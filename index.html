@@ -1,596 +1,414 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr" class="no-js" data-theme="light">
 <head>
-	
-</head><meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, userscalable=no, initial-scale=1">
-	<title>Btchekeli_Accueil</title>
-
-	<!-- meta SEO -->
-	<meta name="description" content="Ce site est la page web (portfolio) de Brunel TCHEKELI (btchekeli). il reprend les élément essentiels de son cv et les détails ">
-	<meta name="keywords" content="portfolio, port folio , cv web, btchekeli, B_tchekeli" >
-	<!-- meta SEO -->
-
-	<!-- CSS -->
-	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.3/css/bulma.min.css">
-	<link rel="stylesheet" href="src/css/main.css">
-	<!-- CSS -->
-
-	<!-- font -->
-	<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet"> 
-
-	<script defer src="https://use.fontawesome.com/releases/v5.0.6/js/all.js"></script>
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css" integrity="sha512-xh6O/CkQoPOWDdYTDqeRdPCVd1SpvCA9XXcUnZS2FmJNp1coAFzvtCN9BmamE+4aHK8yyUHUSCcJHgXloTyT2A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-	<!-- font -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brunel TCHEKELI — Data Analyst · NLP, dataviz & veille · Lyon</title>
+  <meta name="description" content="Brunel TCHEKELI, Data Analyst à Lyon (Master Mines Paris PSL / DataScientest) : analyse de données, text mining, dataviz et veille technologique. CV, projets et expériences.">
+  <meta name="keywords" content="portfolio, cv web, Brunel Tchekeli, btchekeli, data analyst, humanités numériques, veille technologique, développement local">
+  <meta name="author" content="Brunel TCHEKELI">
+  <meta name="theme-color" content="#fbf9f6">
+  <meta property="og:title" content="Brunel TCHEKELI — Data Analyst · NLP, dataviz & veille · Lyon">
+  <meta property="og:description" content="Brunel TCHEKELI, Data Analyst à Lyon (Master Mines Paris PSL / DataScientest) : analyse de données, text mining, dataviz et veille technologique. CV, projets et expériences.">
+  <meta property="og:image" content="https://btchekeli.github.io/src/img/profil_linkedin.jpg">
+  <link rel="icon" href="src/My_logos/logo_secondaire_HB.png">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("bt-theme"); } catch (e) {}
+      if (!t) t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script defer src="assets/js/main.js"></script>
+</head>
 <body>
+<div class="bg-fx" aria-hidden="true"></div>
 
-<!--entete et Menu-->
-<div class="box">
-<nav class="navbar is-fixed-top" role="navigation" aria-label="main navigation">
-	<div class="navbar-brand">
-		<a class="navbar-item" href="index.html">
-				<!--img src="src/img/lotus bleu.jpg" alt="image lotus bleu" width="80" height="180"-->
-		</a>
-		<a role="button" class="navbar-burger" id="burger" aria-label="menu" aria-expanded="false" data-target="navbarBasicExample">
-	      <span aria-hidden="true"></span>
-	      <span aria-hidden="true"></span>
-	      <span aria-hidden="true"></span>
-	    </a>
-	</div>
-	<div class="navbar-menu" id="nav-links">
-		<div class="navbar-end">
-		  	<a href="index.html" class="navbar-item"><strong> Accueil </strong></a>
-		  	<div class="navbar-item has-dropdown is-hoverable">
-		    	<a class="navbar-link">
-		      		<strong>Mes formations</strong>
-		    	</a>
-		    	<div class="navbar-dropdown">
-		    	<a href="data_analyst.html" class="navbar-item">
-		        <strong>Master Data analyst</strong>
-		      	</a>
-		      	<a href="humanum.html" class="navbar-item">
-		        <strong>Humanités Numériques / Digitals Humanities</strong>
-		      	</a>
-		      	<a href="vti.html" class="navbar-item"><strong>Veille Technologique et Innovation</strong></a>
-		      	<a href="sadl.html" class="navbar-item"><strong>Sociologie Développement Local</strong></a>
-		      	</div>
-		    </div>
-			<a href="mes_projets.html" class="navbar-item">
-			<strong>Mes projets</strong>
-				</a>
-				<a href="loisirs.html" class="navbar-item">
-			<strong>Mes loisirs</strong>
-				</a>
-				<div class="navbar-item has-dropdown is-hoverable">
-		    	<a class="navbar-link">
-		      	<strong>More</strong>
-		    	</a>
-		    	<div class="navbar-dropdown">
-		          	<a class="navbar-item">
-		            <a href="contact.html" class="navbar-item"><strong>Contact</strong></a>
-		          	</a>
-		          	<hr class="navbar-divider">
-		          	<a href="a_propos.html" class="navbar-item"><strong>A propos</strong></a>
-		    	</div>
-		  	</div>
-		</div>
-	</div>
-</nav>
-</div>
-<!--Fin entete et Menu-->
-	<!-- banner -->
-	
-		<!--div class="block has-text-centered">
-			<h1 class="title is-3 has-text-link"> Bienvenue sur mon site</h3>
-			<h2 class="title is-4 has-text-link"> Découvrez mes travaux et mon univers !</h2>			
-		</div-->
-		<div class="banner">
-			<img src="src/img/pakata-goh.jpg" alt = "PC avec code" class="banner-image" style="width: 2000px; height: auto;">Photo by <a href="https://unsplash.com/@pakata?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Pakata Goh</a> on <a href="https://unsplash.com/s/photos/pc?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
-		</div>
-	<div class="box">	
-		<div class="column is-mobile is-centered">
-			<div class="box notification is-info is-centered">
-			<h4 class="block title is-4 has has-text-centered"> Postes envisagés</h4>
-			<div class="columns">
-				<div class="column is-one-thirds">
-				<h4 class="title is-4 has has-text-centered">Développement Local</h4>
-					<li>Chargé d'études</li>
-					<li>Chargé de mission Protection de l'enfance (Child Protection officer)</li>
-					<li>chargé de valorisation de la recherche</li>
-					<li>Chargé de missions de développement,</li>
-					<li>Tous postes liés à la Sociologie</li>
-					<li>Tous postes liés aux questions de développement local et de développement durable</li>
-					<li>Autres</li>
-				</div>
-				<div class="column is-one-thirds">
-					<h4 class="title is-4 has has-text-centered">Numériques et Data</h4>
-					<div class="columns">
-						<div class="column is-one-half">
-						<li>Data Analyst</li>
-						<li>Data Manager</li>
-						<li>Chargé d'études statistiques</li>
-						<li>Chargé de production ou de valorisation des données et des usages numériques</li>
-						<li>Conseiller Numérique</li>
-						<li>Chargé de projet transformation numérique des entreprises</li>
-						</div>
-						<div class="column is-one-half">
-						<li>chef de projet numérique</li> 
-						<li>chargé de développement numérique</li>
-						<li>Médiateur numérique</li>
-						<li>responsable de communication numérique</li>
-						<li>responsable d’un fab‐lab</li> 
-						<li>webmaster éditorial</li>
-						<li>Autres</li>
-						</div>
-					</div>
-				</div>
-				<div class="column is-one-thirds">
-					<h4 class="title is-4 has has-text-centered">Veille Technologique et Innovation</h4>
-					<li>Analyste des données brevets / Patent data analyst</li>
-					<li>Chargé de veille technologique, veille brevet</li>
-					<li>Analyste de l'Information Scientifique et Technique</li>
-					<li>Manager de l'innovation</li>
-					<li>Chargé d'études et prospectives socio-économiques</li>
-					<li>Conseiller en organisation et management d'entreprise</li>
-					<li>Autres</li>
-				</div>
-
-			</div>
-			<hr>
-			</div>
-		</div>
-		<div class="container has-text-centered">
-			<a href="contact.html" class="container has-text-centered"><button class="button is-link"> Contactez moi ! </button></a>
-		</div>
-	</div>
-	<!-- banner -->
-	
-	<!-- début du corps du site-->
-<section class="section">
-<div class="columns">
-	<div class="column is-one-fifth">
-		<div class="tile is-child is-link box ">
-			<figure class="image">
-			<img class="is-rounded" src="src/img/profil_linkedin.jpg" width="150" height="200">
-			</figure>
-			<br>
-			<p><strong>Nom :</strong> TCHEKELI</p>
-			<p><strong>Prénom :</strong> Brunel </p>
-			<p><strong>Date de naissance:</strong> 01/06/1477</p>
-			<p><strong>Nationalité :</strong> Bénininoise</p>
-			<p><strong>Mobile :</strong> (+33) send me a mail please</p>
-			<p><strong>Adresse :</strong> Quelque part entre la France et le Bénin</p>
-			<p><strong>Adresse électronique :</strong> brunelt7@gmail.com </p>
-			<p><strong>Site web:</strong> <a href="https://btchekeli.github.io">https://btchekeli.github.io</a></p>
-			<p><a href="https://www.linkedin.com/in/brunel-tchekeli">Linkedin</a></p>
-			<p><a href="https://europa.eu/europass/eportfolio/api/eprofile/shared-profile/03a7e5b2-bd33-4be1-8283-cfd396af3f20?view=html">CV Europass</a></p>
-		</div>
-		<div class="box is-hidden-mobile">
-        <div class="notification is-warning is-hidden-mobile"> 
-        <p><a href="https://fr.wikipedia.org/wiki/Invictus_(po%C3%A8me)"><strong>INVICTUS</strong></a></p>     
-        <p>Dans les ténèbres qui m’enserrent,</p>
-        <p>Noires comme un puits où l’on se noie,</p>
-        <p>Je rends grâce aux dieux quels qu’ils soient,</p>
-        <p>Pour mon âme invincible et fière.</p>
-
-        <p>Dans de cruelles circonstances,</p>
-        <p> Je n’ai ni gémi ni pleuré,</p>
-        <p>Meurtri par cette existence,</p>
-        <p>Je suis debout bien que blessé.</p>
-
-        <p>En ce lieu de colère et de pleurs,</p>
-        <p>Se profile l’ombre de la mort,</p>
-        <p>Je ne sais ce que me réserve le sort,</p>
-        <p>Mais je suis et je resterai sans peur.</p>
-
-        <p>Aussi étroit soit le chemin,</p>
-        <p>Nombreux les châtiments infâmes,</p>
-        <p> Je suis le maître de mon destin,</p>
-        <p>Je suis le capitaine de mon âme </p>
-        <a href="https://fr.wikipedia.org/wiki/William_Ernest_Henley">William Ernest Henley</a>
-        </p>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<div class="progress" aria-hidden="true"></div>
+<header class="nav">
+  <div class="nav__inner">
+    <a class="brand magnetic" data-strength="0.2" href="index.html" aria-label="Accueil — Brunel TCHEKELI">
+      <span class="brand__mark">BT</span>
+      <span>Brunel Tchekeli<span class="brand__dot">.</span></span>
+    </a>
+    <nav class="nav__links" id="menu" aria-label="Navigation principale">
+      <a class="nav__link" href="index.html" aria-current="page">Accueil</a>
+      <div class="dropdown">
+        <button class="nav__link" type="button" aria-expanded="false" aria-haspopup="true">Formations <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="dropdown__menu">
+          <a href="data_analyst.html"><strong>Master Data Analyst</strong><span>Mines Paris PSL · DataScientest</span></a>
+          <a href="humanum.html"><strong>Humanités Numériques</strong><span>Data mining · Université Lyon 2</span></a>
+          <a href="vti.html"><strong>Veille Technologique & Innovation</strong><span>Université Aix-Marseille</span></a>
+          <a href="sadl.html"><strong>Sociologie & Développement Local</strong><span>Socio-anthropologie · Lyon 2</span></a>
         </div>
       </div>
-	</div>
-	<div class="column">
-		<div class="column is-mobile is-centered">
-			<div class="box notification is-warning <!--column is-4-->">
-				<p><em><strong>"La connaissance est puissance ! le pouvoir de la créativité se trouve à l'intérieur de vous ! Trouvez-le puis utilisez-le"</strong></em></p>
-			<p>Knowledge is power! The power of creativity is within! Find it then use it !”</p> 
-			<p>                         (Brunel Tchekeli)</p>	
-			<hr>	
+      <a class="nav__link" href="mes_projets.html">Projets</a>
+      <a class="nav__link" href="loisirs.html">Loisirs</a>
+      <a class="nav__link" href="a_propos.html">À propos</a>
+      <a class="nav__link" href="contact.html">Contact</a>
+    </nav>
+    <div class="nav__actions">
+      <button class="icon-btn theme-toggle magnetic" data-strength="0.4" type="button" aria-label="Changer de thème"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i-sun"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i-moon"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg></button>
+      <button class="icon-btn burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span><span></span><span></span><span></span></span></button>
+    </div>
+  </div>
+</header>
+<main id="contenu">
 
-			<p class="has-text-justified"><em><strong>"Le pouvoir de croire en soi, c'est avec ça que l'on change son Destin. Instinctivement, nous l'avons toujours su"</strong></em></p>	
-			<p> (Brunel TCHEKELI)</p>
-			</div>
-		</div>
-<!--Expériences professionnelles-->	
-<br>		
-		 <h3 class="title is-3">Expériences professionnelles</h3>
-			<div class="box">
-				<div class="columns">
-					<div class="column is-two-thirds">
-						<p><strong>Formateur numérique à la Maison Métropolitaine d'Insertion pour l'emploi (MMIE) </strong></p>
-		           		<p>Ren Formation et Développement</p>
-		        		<p>du 29/01/2024 à aujourd'hui</p>
-		  				<p>Lyon, France</p>
-		  			</div>
-  					<div class="column">  						
-						<img src="src/img/Logo_MMIE.jpg" width="200" height="250">
-						<img src="src/img/Ren_formation.png" width="200" height="250">
-  					</div>
-  				</div>
-  				<hr class="divider">
-
-  					<li> Animation et Accompagnement de différents publics (demandeurs d'emploi, salariés en insertion) à l'utilisation d'outils numériques (Pack Office, Internet, Multimédia) centrés sur la recherche d'emploi (CV, LM, espace emploi, etc.).</li>
-
-					<li> Animation d'ateliers d'initiation/thématiques bureautiques et web (HTML et WordPress) </li> 					
-					
-					<li>Animation d'ateliers d'initiation aux bureautiques et aux outils de travail à distance et de FOAD</li>
-				
-					<li>Formation d'adultes</li>
-				
-					<li>Veille sur les méthodes, outils, matériels, documentation et veille sur technologique sur les TIC</li>
-
-					<li> Cours de programmation Python pour les publics plus avancés</li>
-				
-	
-				
-				</div>
-		 	<div class="box">
-				<div class="columns">
-					<div class="column is-two-thirds">
-						<p><strong>Data analyst chargé du traitement automatique de
-						corpus océrisés</strong></p>
-		           		<p>LARHRA (MSH)</p>
-		        		<p>de 03/04/2023 à 31/07/2023</p>
-		  				<p>Lyon, France</p>
-		  			</div>
-  					<div class="column">
-  						<img src="src/img/GIS-LOGOLARHRA.png" width="100" height="250">
-  					</div>
-  				</div>
-  				<hr class="divider">
-
-  					<li> Stage dans le cadre du projet de recherche AGODA (Analyse sémantique et Graphes relationnels pour l’Ouverture et l’étude des Débats à l’Assemblée nationale).</li>
-
-					<li> Data analyse ; fouilles de textes ; automatisation de la chaine de traitement de données</li> 
-
-					<li> Contribution à la mise en place
-d'une chaîne de traitement automatique d'un corpus textuel massif.</li>
-			</div>
-			<div class="box">
-				<div class="columns">
-					<div class="column is-two-thirds">
-						<p><strong>Stagiaire Chargé d'études à l'Observatoire Départemental de la
-		      				Protection de l'Enfance</strong></p>
-		        		<p>Conseil Départemental de la Loire, Direction de la protection de
-		        		l'enfance</p>
-		        		<p>Observatoire Départemental de la Protection de l'Enfance (ODPE)</p>
-		        		<p>15/03/2022 – 15/09/2022</p>
-		  				<p>Saint-Etienne, France</p>
-		  			</div>
-  					<div class="column">
-  						<img src="src/img/logo-loire.jpg" width="150" height="300">
-  					</div>
-  				</div>
-  				<hr class="divider">
-					<li> Assister la référente ODPE dans l'élaboration et la structuration du
-					bilan statistique du schéma 2017-2021;</li>
-
-					<li> Proposition de méthode pour construire le bilan du schéma à distance
-					en impliquant les partenaires ;</li>
-
-					<li> Participer à la rédaction des synthèses des travaux</li>
-
-					<li> Contribuer à la construction du nouveau schéma par un travail
-					partenarial en interne au département et avec les acteurs extérieurs de
-					la politique enfance.</li>
-			</div>
-			<div class="box">
-				<p><strong>Président Association d'étudiants</strong></p>
-				<p>Association ABEL (Association des Béninois Étudiant de Limoges) </p>
-				<p>11/2017 – 12/2018</p>
-				<p>Limoges, France</p>
-				<hr class="divider">
-				<p>Coordination et management du personnel et membres de l'association pour des événements culturels</p>
-			</div>
-			<div class="box">
-				<p><strong>Chargé d'études dispositifs de prevention des conduites addictives</strong></p>
-				<p>Laboratoire FReD</p>
-				<p>01/03/2018–31/06/2018</p>
-				<p>Limoges, France</p>
-				<hr class="divider">
-				<p>Études sur l’expérimentation DGER pour la mise en œuvre de programmes de
-				prévention des conduites addictives dans les établissements de
-				l’enseignement agricole_Laboratoire FReD</p>
-			</div>
-			<div class="box">
-				<p><strong>Stagiaire à l'OMIJ (Observatoire des Mutations
-				Institutionnelles et Juridiques)</strong></p>
-				<p>Université de Limoges</p>
-				<p>01/05/2017 – 30/06/2017 </p>
-				<p>Limoges, France</p>
-				<hr class="divider">
-				<p>Stage Sociologique, réalisé dans le cadre du projet PRODESAN autour
-				de la notion de « droit à la santé territorial » Université de Limoges/
-				OMIJ (Observatoire des Mutations Institutionnelles et
-				Juridiques)</p>
-			</div>
-			<div class="box">
-				<p><strong>Secrétaire association d'étudiants</strong></p>
-				<p>Association ABEL (Association des Béninois Étudiant de
-				Limoges)</p>
-				<p>10/2016 – 11/2017</p>
-				<p> Limoges, France</p>
-				<hr class="divider">
-				<p>	Association ABEL (Association des Béninois Étudiant de Limoges).,
-				Limoges (France)
-				Secrétaire de l'association ABEL (Association des Béninois Étudiant de
-				Limoges).
-					<li>Rédaction de rapport et de procès-verbal</li>
-					<li>Gestion des tâches administratives et juridiques, à savoir
-				essentiellement la correspondance de l’association,</li>
-					<li>Établissement des convocations et les comptes-rendus des
-				réunions,</li>
-					<li>tenu des différents registres et les archives.</li>
-				</p>
-			</div>
-			<div class="box">
-				<p><strong>Animateur des temps periscolaires</strong></p>
-				<p>Ville de Limoges (Mairie) ; Direction Jeunesse/service politiques éducatives</p>
-				<p>05/09/2016 – 01/09/2018</p>
-				<p> Limoges, France</p>
-				<hr class="divider">
-				<p>
-						<li>Animateur des temps périscolaires dans les écoles et centres de loisirs pour la mairie de limoges, Direction Jeunesse/service politiques éducatives</li>
-						<li>Stage pratique BAFA (Brevet d’Aptitude Fonction animateur) en Accueil Collectif de Mineurs</li>						
-				</p>
-			</div>
-			<div class="box">
-				<p><strong>Conseiller clientèle et ventes d'objets connéctés</strong></p>
-				<p>Espoir Négoce</p>
-				<p>12/2015 – 05/2016</p>
-				<p>Cotonou, Bénin</p>
-				<hr class="divider">
-				<p>Conseiller clientèle et ventes / marketing téléphonie /Ste Espoir Négoce Bénin
-			</div>			
-			<div class="box">
-				<p><strong>Rédacteur</strong></p>
-				<p>GReDys, Porto-Novo (BENIN) Groupe de Réflexion sur les dynamiques sociales / 
-				GReDys</p>
-				<p>10/2015–12/2015</p>
-				<p>Porto-Novo, Bénin</p>
-				<hr class="divider">
-				<p>Rédaction d'articles sociologiques sur les dynamiques sociales</p>
-			</div>
-			<div class="box">
-				<p><strong>Animateur social</strong></p>
-				<p>ONG AERAMR, Bohicon (BENIN)</p>
-				<p>12/2014 – 01/2015 </p>
-				<p>Bohicon, Bénin</p>
-				<hr class="divider">
-				<p>Activités d’intermédiation sociale dans le cadre de la mise en œuvre du programme «Accelerating Hygiene and sanitation for all » /UNICEF/AERAMR</p>
-			</div>		
-<!--Expériences professionnelles-->
-
-<!--Compétences-->
-	
-	<h3 class="title is-3">Compétences Numériques</h2>
-	<div class="box">
-		<h4 class="title is-4">Data Analytics</h4>
-		<img src="src/img/librairies python.jpg" width="300" height="400">
-		<img src="src/img/librairies python1.jpg" width="200" height="500">
-		<img src="src/img/r-logos.png" width="150" height="300">
-		<img src="src/img/bibliometrix-3.png" width="150" height="200">				
-		<img src="src/img/sphinx.png" width="100" height="100">				
-		<img src="src/img/spacy-nltk.jpg"width="100" height="100">
-		<img src="src/img/google_colab.jpeg" width="100" height="100">				
-		<img src="src/img/legend-gephi.png" width="200" height="200">
-		<img src="src/img/logo-WordPress.jpg" width="100" height="100">
-		<img src="src/img/google-analytics.jpg" width="100" height="100">
-		<img src="src/img/xlstat.png" width="90" height="150">
-		<img src="src/img/MicrosoftOffice.jpg" width="100" height="100">
-		<img src="src/img/logo_docker.jpg" width="250" height="250">
-		<img src="src/img/kubernetes.png" width="100" height="200">
-		<img src="src/img/logo-google-cloud-platform.png" width="200" height="100">
-		<img src="src/img/Qlik_Logo.png" width="200" height="100">
-		<img src="src/img/power-bi-logo.jpg" width="200" height="100">
-		<img src="src/img/tableau-bi.png" width="200" height="100">
-		<img src="src/img/looker_logo.png" width="200" height="100">
-		<img src="src/img/logo-cli.png" width="100" height="100">
-	</div>
-	<div class="box">
-		<h4 class="title is-4">Veille Technologique et Innovation</h4>
-		<p>
-		<img src="src/img/scoop-it.png" width="150" height="200">				
-		<img src="src/img/logo-feedly.jpg" width="150" height="200">
-		<img src="src/img/framamind.png" width="150" height="200">
-		<img src="src/img/xmind.jpg" width="150" height="200">
-		<img src="src/img/GooglePatents.png" width="150" height="200">
-		<img src="src/img/PubMed.png" width="150" height="200">
-		<img src="src/img/matheo-analyzer.png" width="100" height="100">
-		<img src="src/img/wipo.png" width="150" height="200">
-		<img src="src/img/Logo-IT.png" width="150" height="200">
-		<img src="src/img/benchmark.jpg" width="200" height="300">
-		</p>
-	</div>
-	<div class="box">
-		<h4 class="title is-4"> Programmation</h4>
-		<img src="src/img/r-logos.png" width="150" height="300">
-		<img src="src/img/python.png" width="150" height="300">
-		<img src="src/img/html-css.png" width="200" height="400">
-		<img src="src/img/github.jpeg" width="100" height="150">
-		<img src="src/img/xmltei.png" width="150" height="300">
-	</div>
-	<div class="box">
-		<h4 class="title is-4">Gestion de projets</h4>
-			<li>Gestion de Projet (PERT, GANTT )</li>
-			<li>Outils de pilotages, gestion des tâches, diagramme de Gantt </li>
-			<li><p>Gestion de projet : Méthodologie cascade
-			<li>Direction d'une association des étudiants</li>
-	</div>
-	<div class="box">
-		<h4 class="title is-4">Autres</h4>						
-			<li>Benchmarking</li>
-			<li>Excellent research analysis and reporting skills</li>
-			<li>Outils de Mindmapping</li>
-	</div>
-<!--Compétences-->
-
-<!--Éducation et formation-->		
- <h3 class="title is-3">Éducation et formation</h3>
-	<div class="box">
-		<div class="columns">
-			<div class="column is-two-thirds">
-				<p><strong>Master Data Analyst </strong></p>
-				<p>Mines Paris PSL Executive / DataScientest</p>
-				<p>10/10/2022 – 30/07/2023</p>
-			</div>
-			<div class="column"><img src="src/img/psl_educative.png" width="150" height="150"></div>
-			<div class="column">
-				<img src="src/img/logo-datascientest.png" width="150" height="150">	
-			</div>
-			
-		</div>
-	</div>
-	<div class="box">
-		<div class="columns">
-			<div class="column is-two-thirds">
-			<p><strong> Master 2 Humanités Numériques, Data Mining : pratiques et méthodes en HN</strong></p>
-			<p>Institut de la communication, Université Lumière Lyon 2</p>
-			<p>12/09/2022 – 30/09/2023</p>
-			</div>
-			<div class="column">
-				<img src="src/img/logo_ICOM.png" width="200" height="300">	
-			</div>
-		</div>
-	</div>
-	<div class="box">
-		<div class="columns">
-			<div class="column is-two-thirds">
-				<p><strong>Master 2 Socio-Anthropologies appliquées au Développement Local</strong></p>
-				<p>Université Lumière Lyon 2</p>
-				<p>23/09/2021 – 30/09/2022</p>
-			</div>
-			<div class="column">
-				<img src="src/img/Université-Lyon-2.png" width="200" height="300">	
-			</div>
-		</div>
-	</div>
-	<div class="box">
-		<div class="columns">
-			<div class="column is-two-thirds">
-				<p><strong>Master 1 Veille technologique et innovation</strong></p>
-				<p>Université Aix-Marseille</p>
-				<p>01/10/2021 – 31/07/2022</p>
-			</div>
-			<div class="column">
-				<img src="src/img/Univ_Aix_Marseille_Science.png" width="200" height="300">	
-			</div>
-		</div>
-	</div>
-	<div class="box">
-		<div class="columns">
-			<div class="column is-two-thirds">
-				<p><strong>Master 1 Humanités Numériques, Data Mining : pratiques et méthodes en HN</strong></p>
-				<p>Institut de la communication, Université Lumière Lyon 2</p>
-				<p>05/09/2020 – 25/06/2021</p>
-			</div>
-			<div class="column">
-				<img src="src/img/logo_ICOM.png" width="200" height="300">	
-			</div>
-		</div>
-	</div>
-	<div class="box">
-		<div class="columns">
-			<div class="column is-two-thirds">
-				<p><strong>Master 1 Socio-Anthropologies appliqués au Développement Local</strong></p>
-				<p>Université Lumière Lyon 2</p>
-				<p>05/09/2019 – 30/07/2020</p>
-			</div>
-			<div class="column">
-				<img src="src/img/Université-Lyon-2.png" width="200" height="300">
-			</div>
-		</div>
-	</div>
-	<div class="box">
-		<div class="columns">
-			<div class="column is-two-thirds">
-				<p><strong>Licence Sciences Sociales et Historiques</strong></p>
-				<p>Université Lumière Lyon 2</p>
-				<p>03/09/2018 – 30/06/2019</p>
-			</div>
-			<div class="column">
-				<img src="src/img/Université-Lyon-2.png" width="200" height="300">	
-			</div>
-		</div>
-	</div>
-	<div class="box">
-		<div class="columns">
-			<div class="column is-two-thirds">
-				<p><strong>Licence Sociologie</strong></p>
-				<p>Université de Limoges</p>
-				<p>04/09/2016 – 15/06/2017</p>
-			</div>
-			<div class="column">
-				<img src="src/img/unilim.jpeg" wwidth="200" height="300">	
-			</div>
-		</div>
-	</div>
-	<div class="box">
-		<div class="columns">
-			<div class="column is-two-thirds">
-				<p><strong>Licence 1 et 2 Sociologie-Anthropologie</strong></p>
-				<p>Université de Porto-Novo</p>
-				<p>03/10/2013 – 05/06/2015</p>
-			</div>
-			<div class="column">
-				<img src="src/img/logo-universite-porto-novo-upn.jpg" width="100" height="200">	
-			</div>
-		</div>
-	</div>
-
-<!--Éducation et formation-->
-
-	<div class="box">
-	 <h3 class="title is-3">Certifications</h3>
-	 	<li><p><strong>Developper une solution d'intélligence artificielle (Machine et deep Learning)</strong></p>
-		<p>Titre RNCP du College de Paris</p></li>
-		<li><p><strong>Brevet D’Aptitude Aux Fonctions D’Animateur en Accueils Collectifs de Mineurs (BAFA)</strong></p>
-		<p>CEMEA 33</p></li>
-		<li><p><strong>La Francophonie : essence culturelle, nécessité politique</strong></p> <p>Janvier 2018 ; Université Lyon 3 ; France Université Numérique</p></li>
-		<li><p><strong>Principes fondamentaux du marketing numérique</strong></p> <p>septembre 2019 ; Google Ateliers Numérique</p></li>
-		<li><p><strong>Introduction à la statistique avec R</strong>, <p>Octobre 2019 ; UPSUD ; France Université Numérique</p></li>
-		<li><p><strong>Participation citoyenne : méthodes et civic tech</strong> <p>Novembre 2019 ; INRIA ; France Université Numérique</p></li>
-		<li><p><strong>S'initier à la fabrication numérique</strong>;</p> <p> Novembre 2019 ; Institut Mines-Télécom ; France Université Numérique</p></li>
-		<li><p><strong>Apprendre à coder avec python :</strong></p> <p>décembre 2019 Université Libre de Bruxelles ; France Université Numérique</p></li>
-	</div>
-	
-
-	</div>
-	</div>
-</div>
+<section class="hero">
+  <div class="wrap">
+    <div class="hero__grid">
+      <div>
+        <span class="status hero__fade"><i></i> À l'écoute d'opportunités · Lyon</span>
+        <p class="eyebrow hero__fade">Brunel TCHEKELI</p>
+        <h1 class="title-xl hero__title">
+          <span class="line"><span>Data Analyst</span></span>
+          <span class="line"><span><span class="serif-it accent">NLP, dataviz</span></span></span>
+          <span class="line"><span>&amp; veille.</span></span>
+        </h1>
+        <p class="lead hero__fade hero__fade--2">Diplômé du Master Data Analyst (Mines Paris PSL · DataScientest) et de trois autres masters, je collecte, analyse et visualise les données, textes compris, pour éclairer les décisions. Une double culture rare : <strong>data</strong> et <strong>sciences sociales</strong>.</p>
+        <div class="hero__cta hero__fade hero__fade--3">
+          <a class="btn btn--primary magnetic" href="https://europa.eu/europass/eportfolio/api/eprofile/shared-profile/03a7e5b2-bd33-4be1-8283-cfd396af3f20?view=html" target="_blank" rel="noopener"><span class="btn__label">Voir mon CV<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><rect x="4" y="3" width="16" height="18" rx="2.5"/><circle cx="12" cy="9" r="2.5"/><path d="M8 16c.8-1.8 2.2-2.6 4-2.6s3.2.8 4 2.6"/></svg></span></a>
+          <a class="btn btn--ghost magnetic" href="contact.html" ><span class="btn__label">Me contacter<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i-arrow"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+          <a class="icon-btn magnetic" data-strength="0.4" href="https://www.linkedin.com/in/brunel-tchekeli" target="_blank" rel="noopener" aria-label="LinkedIn" style="width:52px;height:52px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg></a>
+          <a class="icon-btn magnetic" data-strength="0.4" href="https://github.com/btchekeli" target="_blank" rel="noopener" aria-label="GitHub" style="width:52px;height:52px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
+        </div>
+      </div>
+      <div class="portrait">
+        <div class="portrait__frame"><img src="src/img/profil_linkedin.jpg" alt="Portrait de Brunel TCHEKELI" width="800" height="800"></div>
+        <div class="portrait__badge portrait__badge--a"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><span><b>Data Analyst</b>Mines Paris PSL</span></div>
+        <div class="portrait__badge portrait__badge--b"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg></span><span><b>RNCP 7</b>Intelligence artificielle</span></div>
+      </div>
+    </div>
+    <dl class="facts" data-stagger>
+      <div class="fact" data-reveal><dt>Localisation</dt><dd>Lyon · mobile en France</dd></div>
+      <div class="fact" data-reveal><dt>Contrat recherché</dt><dd>CDI · CDD · mission</dd></div>
+      <div class="fact" data-reveal><dt>Disponibilité</dt><dd>À convenir</dd></div>
+      <div class="fact" data-reveal><dt>Actuellement</dt><dd>Formateur numérique (MMIE)</dd></div>
+    </dl>
+  </div>
 </section>
-  
+
+<section class="section" id="projets">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">01 — Projets phares</p>
+        <h2 class="title-lg" data-split>Des preuves, pas des promesses.</h2>
+      </div>
+      <a class="btn btn--ghost magnetic" href="mes_projets.html" ><span class="btn__label">Tous les projets<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i-arrow"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    </div>
+    <div class="projects projects--3" data-stagger>
+      
+      <article class="card tilt project" data-tilt="5" data-reveal>
+        <div class="project__media">
+          <span class="project__tag">Machine learning</span>
+          <img src="src/img/co2_terre.jpg" alt="" loading="lazy">
+        </div>
+        <div class="project__body">
+          <h3>Global warming : visualisation & prédiction</h3>
+          <p>Application Streamlit réalisée chez DataScientest : analyse détaillée des données du réchauffement climatique et prédiction des anomalies de température jusqu'en 2050. Avec Hélène Lebourg Koulibaly et Guillaume Bogdanowicz.</p>
+          <div class="project__links"><a class="btn btn--primary btn--sm magnetic" href="https://global-warming.streamlit.app/" target="_blank" rel="noopener"><span class="btn__label">Voir l'application<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></div>
+        </div>
+      </article>
+      <article class="card tilt project" data-tilt="5" data-reveal>
+        <div class="project__media">
+          <span class="project__tag">Streamlit · Dataviz</span>
+          <img src="src/img/PACIFIC_DATAVIZ_CHALLENGE_COVER.jpg" alt="" loading="lazy">
+        </div>
+        <div class="project__body">
+          <h3>Pacific Dataviz Challenge 2023</h3>
+          <p>Participation au concours avec une application de visualisation interactive. Les données portent sur le prix des aliments, des fruits et légumes en Nouvelle-Calédonie.</p>
+          <div class="project__links"><a class="btn btn--primary btn--sm magnetic" href="https://pacificdatavizchallenges-tchek.streamlit.app/" target="_blank" rel="noopener"><span class="btn__label">Voir l'application<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></div>
+        </div>
+      </article>
+      <article class="card tilt project" data-tilt="5" data-reveal>
+        <div class="project__media">
+          <span class="project__tag">NLP · Text mining</span>
+          <img src="src/Docs/wordcloud.png" alt="" loading="lazy">
+        </div>
+        <div class="project__body">
+          <h3>Analyse d'avis sur ChatGPT</h3>
+          <p>Fouille de textes et analyse de sentiments à partir d'avis d'utilisateurs sur ChatGPT.</p>
+          <div class="project__links"><a class="btn btn--primary btn--sm magnetic" href="src/Docs/Analyse%20d%27avis%20ChatGPT.html" target="_blank" rel="noopener"><span class="btn__label">Voir l'étude<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="experiences">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">02 — Expériences</p>
+        <h2 class="title-lg" data-split>Expériences professionnelles.</h2>
+      </div>
+      <p class="lead" data-reveal>Data, études et formation : les trois dernières missions, puis le reste du parcours.</p>
+    </div>
+    <div class="timeline">
+      <article class="card xp" data-reveal>
+        <div class="xp__date"><b>Janv. 2024 → aujourd'hui</b>Lyon</div>
+        <div>
+          <h3>Formateur numérique</h3>
+          <p class="xp__org">MMIE — Ren Formation et Développement</p>
+          <div class="xp__body"><ul><li>Accompagnement de publics variés (demandeurs d'emploi, salariés en insertion) aux outils numériques centrés sur la recherche d'emploi : CV, lettre de motivation, espace emploi…</li><li>Ateliers d'initiation et thématiques : bureautique, web (HTML, WordPress), travail à distance et FOAD</li><li>Formation d'adultes et cours de programmation Python pour les publics avancés</li><li>Veille sur les méthodes, outils et technologies de l'information et de la communication</li></ul></div>
+        </div>
+        <div class="xp__logos"><span class="logo-tile"><img src="src/img/Logo_MMIE.jpg" alt="" loading="lazy"></span><span class="logo-tile"><img src="src/img/Ren_formation.png" alt="" loading="lazy"></span></div>
+      </article>
+      <article class="card xp" data-reveal>
+        <div class="xp__date"><b>Avr. → juil. 2023</b>Lyon</div>
+        <div>
+          <h3>Data analyst — traitement automatique de corpus océrisés</h3>
+          <p class="xp__org">LARHRA (MSH Lyon)</p>
+          <div class="xp__body"><ul><li>Stage dans le projet de recherche AGODA : analyse sémantique et graphes relationnels pour l'étude des débats à l'Assemblée nationale</li><li>Data analyse, fouille de textes, automatisation de la chaîne de traitement</li><li>Contribution à une chaîne de traitement automatique d'un corpus textuel massif</li></ul></div>
+        </div>
+        <div class="xp__logos"><span class="logo-tile"><img src="src/img/GIS-LOGOLARHRA.png" alt="" loading="lazy"></span></div>
+      </article>
+      <article class="card xp" data-reveal>
+        <div class="xp__date"><b>Mars → sept. 2022</b>Saint-Étienne</div>
+        <div>
+          <h3>Chargé d'études — Observatoire de la Protection de l'Enfance</h3>
+          <p class="xp__org">Conseil départemental de la Loire</p>
+          <div class="xp__body"><ul><li>Élaboration et structuration du bilan statistique du schéma 2017-2021</li><li>Proposition d'une méthode pour construire le bilan à distance en impliquant les partenaires</li><li>Rédaction des synthèses et contribution au nouveau schéma avec les acteurs de la politique enfance</li></ul></div>
+        </div>
+        <div class="xp__logos"><span class="logo-tile"><img src="src/img/logo-loire.jpg" alt="" loading="lazy"></span></div>
+      </article>
+      <details class="card xp-more" data-reveal>
+        <summary><span><b>Autres expériences</b><small>8 expériences de 2014 à 2018 : études, associatif, animation, vente — France et Bénin</small></span><span class="xp-more__icon" aria-hidden="true">+</span></summary>
+        <div class="xp-rows">
+        <div class="xp-row">
+          <span class="xp-row__date">Nov. 2017 → déc. 2018</span>
+          <span><b>Président d'association étudiante</b> — ABEL — Association des Béninois Étudiants de Limoges<small>Coordination des membres et management pour des événements culturels</small></span>
+          <span class="xp-row__place">Limoges</span>
+        </div>
+        <div class="xp-row">
+          <span class="xp-row__date">Mars → juin 2018</span>
+          <span><b>Chargé d'études — prévention des conduites addictives</b> — Laboratoire FReD<small>Étude sur l'expérimentation DGER de programmes de prévention dans l'enseignement agricole</small></span>
+          <span class="xp-row__place">Limoges</span>
+        </div>
+        <div class="xp-row">
+          <span class="xp-row__date">Mai → juin 2017</span>
+          <span><b>Stagiaire en sociologie</b> — OMIJ — Université de Limoges<small>Projet PRODESAN autour de la notion de « droit à la santé territorial »</small></span>
+          <span class="xp-row__place">Limoges</span>
+        </div>
+        <div class="xp-row">
+          <span class="xp-row__date">Oct. 2016 → nov. 2017</span>
+          <span><b>Secrétaire d'association étudiante</b> — ABEL<small>Rapports et procès-verbaux, correspondance, convocations, comptes-rendus, registres et archives</small></span>
+          <span class="xp-row__place">Limoges</span>
+        </div>
+        <div class="xp-row">
+          <span class="xp-row__date">Sept. 2016 → sept. 2018</span>
+          <span><b>Animateur des temps périscolaires</b> — Ville de Limoges — Direction Jeunesse<small>Animation dans les écoles et centres de loisirs</small></span>
+          <span class="xp-row__place">Limoges</span>
+        </div>
+        <div class="xp-row">
+          <span class="xp-row__date">Déc. 2015 → mai 2016</span>
+          <span><b>Conseiller clientèle & ventes d'objets connectés</b> — Espoir Négoce<small>Conseil, vente et marketing téléphonie</small></span>
+          <span class="xp-row__place">Cotonou</span>
+        </div>
+        <div class="xp-row">
+          <span class="xp-row__date">Oct. → déc. 2015</span>
+          <span><b>Rédacteur</b> — GReDys — Groupe de Réflexion sur les Dynamiques Sociales<small>Rédaction d'articles sociologiques sur les dynamiques sociales</small></span>
+          <span class="xp-row__place">Porto-Novo</span>
+        </div>
+        <div class="xp-row">
+          <span class="xp-row__date">Déc. 2014 → janv. 2015</span>
+          <span><b>Animateur social</b> — ONG AERAMR<small>Intermédiation sociale pour le programme « Accelerating Hygiene and Sanitation for All » (UNICEF)</small></span>
+          <span class="xp-row__place">Bohicon</span>
+        </div>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="competences">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">03 — Compétences</p>
+        <h2 class="title-lg" data-split>Compétences techniques.</h2>
+      </div>
+      <p class="lead" data-reveal>Les outils que j'utilise, classés par usage.</p>
+    </div>
+    <div class="grid-3" data-stagger>
+      
+      <article class="card tilt role-card" data-tilt="5" data-reveal>
+        <span class="role-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>
+        <h3>Analyse de données & ML</h3>
+        <div class="chips"><span class="chip">Python</span><span class="chip">pandas</span><span class="chip">NumPy</span><span class="chip">scikit-learn</span><span class="chip">SciPy</span><span class="chip">StatsModels</span><span class="chip">R</span><span class="chip">SQL</span><span class="chip">Statistiques</span><span class="chip">Machine learning</span><span class="chip">Jupyter</span><span class="chip">XLSTAT</span><span class="chip">Excel</span></div>
+      </article>
+      <article class="card tilt role-card" data-tilt="5" data-reveal>
+        <span class="role-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg></span>
+        <h3>Dataviz & BI</h3>
+        <div class="chips"><span class="chip">Power BI</span><span class="chip">Tableau</span><span class="chip">Looker</span><span class="chip">Qlik</span><span class="chip">Streamlit</span><span class="chip">Matplotlib</span><span class="chip">Seaborn</span><span class="chip">Google Analytics</span></div>
+      </article>
+      <article class="card tilt role-card" data-tilt="5" data-reveal>
+        <span class="role-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span>
+        <h3>Text mining & NLP</h3>
+        <div class="chips"><span class="chip">spaCy</span><span class="chip">NLTK</span><span class="chip">Corpus océrisés</span><span class="chip">Fouille de textes</span><span class="chip">Analyse de sentiments</span><span class="chip">Gephi (réseaux)</span><span class="chip">NetworkX</span><span class="chip">Bibliometrix</span><span class="chip">XML-TEI</span></div>
+      </article>
+      <article class="card tilt role-card" data-tilt="5" data-reveal>
+        <span class="role-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12l6-6"/><circle cx="12" cy="12" r="1"/></svg></span>
+        <h3>Veille & information</h3>
+        <div class="chips"><span class="chip">Veille brevets</span><span class="chip">Google Patents</span><span class="chip">OMPI / WIPO</span><span class="chip">PubMed</span><span class="chip">Matheo Analyzer</span><span class="chip">Feedly</span><span class="chip">Scoop.it</span><span class="chip">Benchmarking</span><span class="chip">Mind mapping</span></div>
+      </article>
+      <article class="card tilt role-card" data-tilt="5" data-reveal>
+        <span class="role-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span>
+        <h3>Environnement technique</h3>
+        <div class="chips"><span class="chip">Git & GitHub</span><span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">Google Cloud</span><span class="chip">Google Colab</span><span class="chip">Ligne de commande</span><span class="chip">HTML / CSS</span><span class="chip">WordPress</span><span class="chip">Pack Office</span></div>
+      </article>
+      <article class="card tilt role-card" data-tilt="5" data-reveal>
+        <span class="role-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 21c0-9 5-15 15-16-1 10-7 15-15 16z"/><path d="M5 21l8-8"/></svg></span>
+        <h3>Gestion de projet & transverses</h3>
+        <div class="chips"><span class="chip">Gantt · PERT</span><span class="chip">Méthode en cascade</span><span class="chip">Études et diagnostics</span><span class="chip">Rédaction de rapports</span><span class="chip">Formation d'adultes</span><span class="chip">Animation d'ateliers</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="formation">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">04 — Formation</p>
+        <h2 class="title-lg" data-split>Quatre masters complémentaires.</h2>
+      </div>
+      <p class="lead" data-reveal>Bac+5 en data, humanités numériques, veille et sociologie.</p>
+    </div>
+    <div class="grid-2" data-stagger="0.06">
+      
+      <a class="card tilt edu-card" data-tilt="5" data-reveal href="data_analyst.html">
+        <span class="logo-tile"><img src="src/img/psl_educative.png" alt="" loading="lazy"></span>
+        <div>
+          <span class="num">2022 — 2023</span>
+          <h3>Master Data Analyst</h3>
+          <p>Mines Paris PSL Executive · DataScientest</p>
+          <p class="accent" style="margin-top:.25rem">+ titre RNCP 7 « Développer une solution d'IA »</p>
+        </div>
+      </a>
+      <a class="card tilt edu-card" data-tilt="5" data-reveal href="humanum.html">
+        <span class="logo-tile"><img src="src/img/logo_ICOM.png" alt="" loading="lazy"></span>
+        <div>
+          <span class="num">2020 — 2023</span>
+          <h3>Master Humanités Numériques</h3>
+          <p>Data mining · ICOM, Université Lyon 2</p>
+          <p class="accent" style="margin-top:.25rem">M1 2020-2021 · M2 2022-2023</p>
+        </div>
+      </a>
+      <a class="card tilt edu-card" data-tilt="5" data-reveal href="vti.html">
+        <span class="logo-tile"><img src="src/img/Univ_Aix_Marseille_Science.png" alt="" loading="lazy"></span>
+        <div>
+          <span class="num">2021 — 2022</span>
+          <h3>Master 1 Veille technologique & innovation</h3>
+          <p>Université Aix-Marseille</p>
+          <p class="accent" style="margin-top:.25rem">Intelligence économique, information brevet</p>
+        </div>
+      </a>
+      <a class="card tilt edu-card" data-tilt="5" data-reveal href="sadl.html">
+        <span class="logo-tile"><img src="src/img/Universit%C3%A9-Lyon-2.png" alt="" loading="lazy"></span>
+        <div>
+          <span class="num">2019 — 2022</span>
+          <h3>Master Socio-anthropologies du développement local</h3>
+          <p>Université Lumière Lyon 2</p>
+          <p class="accent" style="margin-top:.25rem">M1 2019-2020 · M2 2021-2022</p>
+        </div>
+      </a>
+    </div>
+    <p class="muted edu-licences" data-reveal><b>Licences :</b> Sciences sociales et historiques (Lyon 2, 2019) · Sociologie (Limoges, 2017) · Sociologie-Anthropologie L1-L2 (Porto-Novo, 2015)</p>
+  </div>
+</section>
+
+<section class="section" id="certifications">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">05 — Certifications</p>
+        <h2 class="title-lg" data-split>Certifications.</h2>
+      </div>
+    </div>
+    <div class="certs" data-stagger="0.05">
+      <div class="cert" data-reveal><h3>Développer une solution d'intelligence artificielle (Machine et Deep Learning)</h3><span>Titre RNCP niveau 7 — Collège de Paris</span></div>
+      <div class="cert" data-reveal><h3>Brevet d'aptitude aux fonctions d'animateur (BAFA)</h3><span>CEMEA 33</span></div>
+      <div class="cert" data-reveal><h3>La Francophonie : essence culturelle, nécessité politique</h3><span>Janv. 2018 — Université Lyon 3 · FUN</span></div>
+      <div class="cert" data-reveal><h3>Principes fondamentaux du marketing numérique</h3><span>Sept. 2019 — Google Ateliers Numériques</span></div>
+      <div class="cert" data-reveal><h3>Introduction à la statistique avec R</h3><span>Oct. 2019 — UPSUD · FUN</span></div>
+      <div class="cert" data-reveal><h3>Participation citoyenne : méthodes et civic tech</h3><span>Nov. 2019 — INRIA · FUN</span></div>
+      <div class="cert" data-reveal><h3>S'initier à la fabrication numérique</h3><span>Nov. 2019 — Institut Mines-Télécom · FUN</span></div>
+      <div class="cert" data-reveal><h3>Apprendre à coder avec Python</h3><span>Déc. 2019 — Université Libre de Bruxelles · FUN</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="postes">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">06 — Postes recherchés</p>
+        <h2 class="title-lg" data-split>Où je peux vous être utile.</h2>
+      </div>
+    </div>
+    <div class="grid-3" data-stagger>
+      
+      <article class="card role-card role-card--main" data-reveal>
+        <span class="chip chip--accent">Priorité</span>
+        <h3>Data & numérique</h3>
+        <ul class="list-check"><li>Data Analyst</li><li>Chargé d'études statistiques</li><li>Data Manager</li><li>Chef de projet numérique</li><li>Conseiller / médiateur numérique</li></ul>
+      </article>
+      <article class="card role-card" data-reveal>
+        
+        <h3>Veille & innovation</h3>
+        <ul class="list-check"><li>Analyste de données brevets</li><li>Chargé de veille technologique</li><li>Analyste de l'information scientifique et technique</li></ul>
+      </article>
+      <article class="card role-card" data-reveal>
+        
+        <h3>Études & territoires</h3>
+        <ul class="list-check"><li>Chargé d'études</li><li>Chargé de mission développement local</li><li>Protection de l'enfance</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="cta" data-reveal="scale">
+      <p class="eyebrow">Mon profil vous intéresse ?</p>
+      <h2>Parlons de votre <span class="serif-it">poste.</span></h2>
+      <p>Je réponds rapidement. Vous pouvez aussi m'écrire directement à brunelt7@gmail.com.</p>
+      <div class="cta__actions">
+        <a class="btn btn--primary magnetic" href="contact.html" ><span class="btn__label">Me contacter<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i-arrow"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+        <a class="btn btn--ghost magnetic" href="https://europa.eu/europass/eportfolio/api/eprofile/shared-profile/03a7e5b2-bd33-4be1-8283-cfd396af3f20?view=html" target="_blank" rel="noopener"><span class="btn__label">Voir mon CV<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M7 17L17 7M9 7h8v8"/></svg></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
 
 <footer class="footer">
-  <div class="content has-text-centered">
-    <p>
-      Made with <strong>HTML and <a href="https://bulma.io/">Bulma</a></strong> by <a href="index.html"><strong>Brunel TCHEKELI</strong></a>. The source code is licensed
-      <!--a href="http://opensource.org/licenses/mit-license.php">MIT</a>. The website content
-      is licensed <a href="http://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY NC SA 4.0</a-->.
-    </p>
-    <a href="https://bulma.io">
-  	<img
-	    src="https://bulma.io/images/made-with-bulma.png"
-	    alt="Made with Bulma"
-	    width="128"
-	    height="24">
-	</a>
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <p class="eyebrow">Travaillons ensemble</p>
+        <p class="footer__big"><a href="mailto:brunelt7@gmail.com">brunelt7@gmail.com</a></p>
+      </div>
+      <div class="footer__links">
+        <a class="btn btn--ghost btn--sm magnetic" href="https://www.linkedin.com/in/brunel-tchekeli" target="_blank" rel="noopener"><span class="btn__label">LinkedIn<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg></span></a>
+        <a class="btn btn--ghost btn--sm magnetic" href="https://github.com/btchekeli" target="_blank" rel="noopener"><span class="btn__label">GitHub<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span></a>
+        <a class="btn btn--ghost btn--sm magnetic" href="https://europa.eu/europass/eportfolio/api/eprofile/shared-profile/03a7e5b2-bd33-4be1-8283-cfd396af3f20?view=html" target="_blank" rel="noopener"><span class="btn__label">CV Europass<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><rect x="4" y="3" width="16" height="18" rx="2.5"/><circle cx="12" cy="9" r="2.5"/><path d="M8 16c.8-1.8 2.2-2.6 4-2.6s3.2.8 4 2.6"/></svg></span></a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span data-year>2026</span> Brunel TCHEKELI — conçu et codé à la main.</span>
+      <span>Hébergé sur GitHub Pages · <a href="#contenu">Haut de page ↑</a></span>
+    </div>
   </div>
-</footer>	
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js"></script>
-<script src="src/js/main.js"></script>
+</footer>
 </body>
 </html>
