@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://btchekeli.github.io/sitemap.xml
