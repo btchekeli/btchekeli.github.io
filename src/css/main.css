@@ -1,0 +1,8 @@
+@import url('style.css');
+
+/* Legacy compatibility */
+.box {
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-card);
+}

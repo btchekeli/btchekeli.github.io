@@ -1,134 +1,214 @@
 <!DOCTYPE html>
-<html lang="fr" class="no-js" data-theme="light">
+<html lang="fr" data-theme="light" data-palette="sapphire">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Contact — Brunel TCHEKELI</title>
-  <meta name="description" content="Contacter Brunel TCHEKELI : e-mail, LinkedIn, CV Europass, ou formulaire de message.">
-  <meta name="keywords" content="portfolio, cv web, Brunel Tchekeli, btchekeli, data analyst, humanités numériques, veille technologique, développement local">
+  <title>Contactez-moi | Brunel TCHEKELI</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Contactez Brunel TCHEKELI pour toute opportunité en Data Analysis, Intelligence Artificielle, Veille Technologique ou formation numérique.">
+  <meta name="keywords" content="Contact, Brunel Tchekeli, Email, Recrutement, Data Analyst, Lyon">
   <meta name="author" content="Brunel TCHEKELI">
-  <meta name="theme-color" content="#fbf9f6">
-  <meta property="og:title" content="Contact — Brunel TCHEKELI">
-  <meta property="og:description" content="Contacter Brunel TCHEKELI : e-mail, LinkedIn, CV Europass, ou formulaire de message.">
-  <meta property="og:image" content="https://btchekeli.github.io/src/img/profil_linkedin.jpg">
-  <link rel="icon" href="src/My_logos/logo_secondaire_HB.png">
-  <script>
-    (function () {
-      var t = null;
-      try { t = localStorage.getItem("bt-theme"); } catch (e) {}
-      if (!t) t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-      document.documentElement.setAttribute("data-theme", t);
-    })();
-  </script>
+
+  <!-- Fonts & Icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css">
-  <script defer src="assets/js/main.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Core Modern Stylesheet -->
+  <link rel="stylesheet" href="src/css/style.css">
 </head>
 <body>
-<div class="bg-fx" aria-hidden="true"></div>
 
-<a class="skip-link" href="#contenu">Aller au contenu</a>
-<div class="progress" aria-hidden="true"></div>
-<header class="nav">
-  <div class="nav__inner">
-    <a class="brand magnetic" data-strength="0.2" href="index.html" aria-label="Accueil — Brunel TCHEKELI">
-      <span class="brand__mark">BT</span>
-      <span>Brunel Tchekeli<span class="brand__dot">.</span></span>
-    </a>
-    <nav class="nav__links" id="menu" aria-label="Navigation principale">
-      <a class="nav__link" href="index.html">Accueil</a>
-      <div class="dropdown">
-        <button class="nav__link" type="button" aria-expanded="false" aria-haspopup="true">Formations <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M6 9l6 6 6-6"/></svg></button>
-        <div class="dropdown__menu">
-          <a href="data_analyst.html"><strong>Master Data Analyst</strong><span>Mines Paris PSL · DataScientest</span></a>
-          <a href="humanum.html"><strong>Humanités Numériques</strong><span>Data mining · Université Lyon 2</span></a>
-          <a href="vti.html"><strong>Veille Technologique & Innovation</strong><span>Université Aix-Marseille</span></a>
-          <a href="sadl.html"><strong>Sociologie & Développement Local</strong><span>Socio-anthropologie · Lyon 2</span></a>
+  <!-- Ambient canvas and glow -->
+
+  <!-- Header -->
+  <header class="navbar-wrap">
+    <nav class="navbar" role="navigation" aria-label="Navigation principale">
+      <a href="index.html" class="nav-brand">
+        <img src="src/img/profil_linkedin.jpg" alt="Brunel Tchekeli" class="nav-brand-avatar">
+        <div class="nav-brand-text">Brunel <span>Tchekeli</span></div>
+      </a>
+
+      <div class="nav-links">
+        <a href="index.html" class="nav-link"><i class="fa-solid fa-arrow-left"></i> Accueil</a>
+        <a href="data_analyst.html" class="nav-link">Master Data Analyst</a>
+        <a href="humanum.html" class="nav-link">Humanités Numériques</a>
+        <a href="vti.html" class="nav-link">Veille & Innovation</a>
+        <a href="mes_projets.html" class="nav-link">Mes projets</a>
+        <a href="a_propos.html" class="nav-link">À propos</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <!-- Palette Dropdown -->
+        <div class="palette-dropdown-wrap">
+          <button id="palette-toggle-btn" class="palette-toggle-btn" aria-label="Choisir une palette de couleurs" title="Changer les couleurs">
+            <i class="fa-solid fa-palette"></i>
+          </button>
+          <div id="palette-menu" class="palette-menu">
+            <button class="palette-option-btn active" data-palette="sapphire">
+              <span class="palette-swatch-circle" style="background: linear-gradient(135deg, #0ea5e9, #2563eb);"></span>
+              <span>Saphir & Azur (Défaut)</span>
+            </button>
+            <button class="palette-option-btn" data-palette="emerald">
+              <span class="palette-swatch-circle" style="background: linear-gradient(135deg, #10b981, #06b6d4);"></span>
+              <span>Émeraude & Or</span>
+            </button>
+            <button class="palette-option-btn" data-palette="sunset">
+              <span class="palette-swatch-circle" style="background: linear-gradient(135deg, #f43f5e, #f97316);"></span>
+              <span>Sunset & Corail</span>
+            </button>
+            <button class="palette-option-btn" data-palette="amethyst">
+              <span class="palette-swatch-circle" style="background: linear-gradient(135deg, #a855f7, #ec4899);"></span>
+              <span>Améthyste & Violet</span>
+            </button>
+            <button class="palette-option-btn" data-palette="gold">
+              <span class="palette-swatch-circle" style="background: linear-gradient(135deg, #fbbf24, #d97706);"></span>
+              <span>Or Prestige & Bronze</span>
+            </button>
+          </div>
         </div>
+
+        <button id="theme-toggle-btn" class="theme-toggle-btn" aria-label="Changer de thème">
+          <i id="theme-icon" class="fa-solid fa-sun"></i>
+        </button>
+        <button id="mobile-toggle" class="mobile-toggle-btn" aria-label="Menu mobile">
+          <i class="fa-solid fa-bars"></i>
+        </button>
       </div>
-      <a class="nav__link" href="mes_projets.html">Projets</a>
-      <a class="nav__link" href="loisirs.html">Loisirs</a>
-      <a class="nav__link" href="a_propos.html">À propos</a>
-      <a class="nav__link" href="contact.html" aria-current="page">Contact</a>
     </nav>
-    <div class="nav__actions">
-      <button class="icon-btn theme-toggle magnetic" data-strength="0.4" type="button" aria-label="Changer de thème"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i-sun"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i-moon"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg></button>
-      <button class="icon-btn burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span><span></span><span></span><span></span></span></button>
-    </div>
-  </div>
-</header>
-<main id="contenu">
 
-<section class="page-hero">
-  <div class="wrap">
-    <div class="crumbs hero__fade"><a href="index.html">Accueil</a><span>/</span><span>Contact</span></div>
-    <h1 class="hero__title"><span class="line"><span>Laissez-moi</span></span><span class="line"><span>un <span class="serif-it accent">message.</span></span></span></h1>
-    <p class="lead hero__fade hero__fade--2">Vous avez trouvé mon profil intéressant ? Écrivez-moi : une offre, une question, un projet… je vous réponds rapidement.</p>
-  </div>
-</section>
+    <!-- Mobile Drawer -->
+    <div id="mobile-nav" class="mobile-nav">
+      <a href="index.html"><i class="fa-solid fa-house"></i> Accueil</a>
+      <a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a>
+      <a href="mes_projets.html"><i class="fa-solid fa-laptop-code"></i> Mes projets</a>
+      <a href="data_analyst.html"><i class="fa-solid fa-chart-line"></i> Master Data Analyst</a>
+      <a href="humanum.html"><i class="fa-solid fa-brain"></i> Humanités Numériques</a>
+      <a href="vti.html"><i class="fa-solid fa-binoculars"></i> Veille & Innovation</a>
+      <a href="a_propos.html"><i class="fa-solid fa-user"></i> À propos</a>
+    </div>
+  </header>
 
-<section class="section section--tight">
-  <div class="wrap contact-grid">
-    <form class="card form" id="contact-form" data-to="brunelt7@gmail.com" data-reveal>
-      <div class="form__row">
-        <div class="field"><label for="name">Nom</label><input id="name" name="name" type="text" placeholder="Prénom Nom" autocomplete="name" required></div>
-        <div class="field"><label for="email">E-mail</label><input id="email" name="email" type="email" placeholder="vous@exemple.fr" autocomplete="email"></div>
+  <main style="padding-top: 8rem; min-height: 80vh;">
+    <div class="container">
+      
+      <!-- Page Hero Header -->
+      <div class="section-header" style="margin-bottom: 3rem;">
+        <span class="section-tag"><i class="fa-solid fa-paper-plane"></i> Contact Direct</span>
+        <h2>Entrons en Contact</h2>
+        <p>Une question, une mission data ou une opportunité d’embauche ? Je réponds rapidement avec grand plaisir.</p>
       </div>
-      <div class="field"><label for="subject">Sujet</label><input id="subject" name="subject" type="text" placeholder="À propos de votre candidature"></div>
-      <div class="field"><label for="message">Message</label><textarea id="message" name="message" placeholder="Votre message" required></textarea></div>
-      <div style="display:flex;flex-wrap:wrap;gap:.8rem;align-items:center">
-        <button class="btn btn--primary magnetic" type="submit"><span class="btn__label">Envoyer <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i-arrow"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
-        <button class="btn btn--ghost magnetic" type="reset"><span class="btn__label">Effacer</span></button>
-      </div>
-      <p class="form__note" aria-live="polite">Le bouton « Envoyer » ouvre votre messagerie avec le message déjà rempli.</p>
-    </form>
-    <div class="contact-list" data-stagger>
-      <a class="contact-item" href="mailto:brunelt7@gmail.com" data-copy="brunelt7@gmail.com" data-reveal><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg></span><span><small>E-mail (cliquer pour copier)</small><b>brunelt7@gmail.com</b></span><span class="copy-ok">Copié ✓</span></a>
-      <a class="contact-item" href="https://www.linkedin.com/in/brunel-tchekeli" target="_blank" rel="noopener" data-reveal><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg></span><span><small>LinkedIn</small><b>brunel-tchekeli</b></span></a>
-      <a class="contact-item" href="https://europa.eu/europass/eportfolio/api/eprofile/shared-profile/03a7e5b2-bd33-4be1-8283-cfd396af3f20?view=html" target="_blank" rel="noopener" data-reveal><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><rect x="4" y="3" width="16" height="18" rx="2.5"/><circle cx="12" cy="9" r="2.5"/><path d="M8 16c.8-1.8 2.2-2.6 4-2.6s3.2.8 4 2.6"/></svg></span><span><small>CV complet</small><b>CV Europass</b></span></a>
-      <a class="contact-item" href="https://github.com/btchekeli" target="_blank" rel="noopener" data-reveal><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span><span><small>Code source</small><b>github.com/btchekeli</b></span></a>
-      <div class="contact-item" data-reveal><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span><small>Localisation</small><b>Quelque part entre la France et le Bénin</b></span></div>
-    </div>
-  </div>
-</section>
 
-<section class="section">
-  <div class="wrap">
-    <div class="section-head">
-      <div>
-        <p class="eyebrow">Avant de se quitter</p>
-        <h2 class="title-lg" data-split>Invictus.</h2>
-      </div>
-      <p class="lead" data-reveal>Merci de votre visite. Je vous laisse ce poème de l'écrivain britannique <a class="accent" href="https://fr.wikipedia.org/wiki/William_Ernest_Henley" target="_blank" rel="noopener">William Ernest Henley</a>, que j'ai toujours trouvé très inspirant.</p>
-    </div>
-    <div class="card" data-reveal>
-      <div class="poem"><p>Dans les ténèbres qui m'enserrent,<br>Noires comme un puits où l'on se noie,<br>Je rends grâce aux dieux quels qu'ils soient,<br>Pour mon âme invincible et fière.</p><p>Dans de cruelles circonstances,<br>Je n'ai ni gémi ni pleuré,<br>Meurtri par cette existence,<br>Je suis debout bien que blessé.</p><p>En ce lieu de colère et de pleurs,<br>Se profile l'ombre de la mort,<br>Je ne sais ce que me réserve le sort,<br>Mais je suis et je resterai sans peur.</p><p>Aussi étroit soit le chemin,<br>Nombreux les châtiments infâmes,<br>Je suis le maître de mon destin,<br>Je suis le capitaine de mon âme.</p></div>
-      <p class="muted" style="margin:0;font-size:.9rem">— <a class="accent" href="https://fr.wikipedia.org/wiki/Invictus_(po%C3%A8me)" target="_blank" rel="noopener">Invictus</a>, William Ernest Henley</p>
-    </div>
-  </div>
-</section>
-</main>
+      <div class="contact-grid" style="margin-bottom: 5rem;">
+        
+        <!-- Info Column -->
+        <div class="glass-card contact-info-card">
+          <h3 style="font-size: 1.4rem; margin-bottom: 0.5rem;">Coordonnées & Réseaux</h3>
+          <p style="color: var(--text-secondary); line-height: 1.6;">
+            Basé en région lyonnaise et ouvert au télétravail ou aux déplacements, je suis immédiatement joignable.
+          </p>
 
-<footer class="footer">
-  <div class="wrap">
-    <div class="footer__grid">
-      <div>
-        <p class="eyebrow">Travaillons ensemble</p>
-        <p class="footer__big"><a href="mailto:brunelt7@gmail.com">brunelt7@gmail.com</a></p>
+          <div class="contact-method">
+            <div class="contact-method-icon">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div class="contact-method-text" style="flex-grow: 1;">
+              <h4>Email</h4>
+              <p>brunelt7@gmail.com</p>
+            </div>
+            <button id="copy-email-btn" class="btn btn-outline btn-sm" title="Copier l'adresse email">
+              <i class="fa-solid fa-copy"></i> Copier
+            </button>
+          </div>
+
+          <div class="contact-method">
+            <div class="contact-method-icon" style="color: #60a5fa; background: rgba(96, 165, 250, 0.15);">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </div>
+            <div class="contact-method-text">
+              <h4>LinkedIn</h4>
+              <p><a href="https://www.linkedin.com/in/brunel-tchekeli" target="_blank" rel="noopener" style="color: var(--accent-cyan);">linkedin.com/in/brunel-tchekeli</a></p>
+            </div>
+          </div>
+
+          <div class="contact-method">
+            <div class="contact-method-icon" style="color: #c084fc; background: rgba(192, 132, 252, 0.15);">
+              <i class="fa-brands fa-github"></i>
+            </div>
+            <div class="contact-method-text">
+              <h4>GitHub</h4>
+              <p><a href="https://github.com/Btchekeli" target="_blank" rel="noopener" style="color: var(--accent-cyan);">github.com/Btchekeli</a></p>
+            </div>
+          </div>
+
+          <div class="contact-method">
+            <div class="contact-method-icon" style="color: #34d399; background: rgba(52, 211, 153, 0.15);">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div class="contact-method-text">
+              <h4>Localisation</h4>
+              <p>Lyon, France ⇄ Bénin</p>
+            </div>
+          </div>
+
+          <div style="margin-top: 0.5rem;">
+            <a href="https://europa.eu/europass/eportfolio/api/eprofile/shared-profile/03a7e5b2-bd33-4be1-8283-cfd396af3f20?view=html" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%;">
+              <i class="fa-solid fa-id-card"></i> Voir mon profil Europass Officiel
+            </a>
+          </div>
+        </div>
+
+        <!-- Form Column -->
+        <div class="glass-card">
+          <h3 style="font-size: 1.4rem; margin-bottom: 0.5rem;">Formulaire de Message</h3>
+          <p style="color: var(--text-secondary); margin-bottom: 1.5rem; font-size: 0.95rem;">
+            Remplissez ce formulaire pour m'adresser directement votre message ou votre proposition.
+          </p>
+          
+          <form id="contact-form" class="contact-form">
+            <div class="form-group">
+              <label for="contact-name">Votre Nom ou Entreprise *</label>
+              <input type="text" id="contact-name" class="form-control" placeholder="ex: Cabinet / Entreprise X" required>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email">Votre Email de Réponse *</label>
+              <input type="email" id="contact-email" class="form-control" placeholder="ex: contact@entreprise.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-subject">Sujet du Message</label>
+              <input type="text" id="contact-subject" class="form-control" placeholder="ex: Proposition de poste Data Analyst">
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Votre Message *</label>
+              <textarea id="contact-message" class="form-control" placeholder="Bonjour Brunel, votre profil nous intéresse pour..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="margin-top: 0.75rem; width: 100%;">
+              <i class="fa-solid fa-paper-plane"></i> Envoyer mon message
+            </button>
+          </form>
+        </div>
+
       </div>
-      <div class="footer__links">
-        <a class="btn btn--ghost btn--sm magnetic" href="https://www.linkedin.com/in/brunel-tchekeli" target="_blank" rel="noopener"><span class="btn__label">LinkedIn<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg></span></a>
-        <a class="btn btn--ghost btn--sm magnetic" href="https://github.com/btchekeli" target="_blank" rel="noopener"><span class="btn__label">GitHub<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span></a>
-        <a class="btn btn--ghost btn--sm magnetic" href="https://europa.eu/europass/eportfolio/api/eprofile/shared-profile/03a7e5b2-bd33-4be1-8283-cfd396af3f20?view=html" target="_blank" rel="noopener"><span class="btn__label">CV Europass<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><rect x="4" y="3" width="16" height="18" rx="2.5"/><circle cx="12" cy="9" r="2.5"/><path d="M8 16c.8-1.8 2.2-2.6 4-2.6s3.2.8 4 2.6"/></svg></span></a>
-      </div>
+
     </div>
-    <div class="footer__bottom">
-      <span>© <span data-year>2026</span> Brunel TCHEKELI — conçu et codé à la main.</span>
-      <span>Hébergé sur GitHub Pages · <a href="#contenu">Haut de page ↑</a></span>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container" style="text-align: center;">
+      <p style="color: var(--text-muted); font-size: 0.9rem;">
+        © 2026 Brunel TCHEKELI — Contact & Recrutement.
+      </p>
     </div>
-  </div>
-</footer>
+  </footer>
+
+  <script src="src/js/app.js"></script>
+  <script src="src/js/effects.js"></script>
 </body>
 </html>

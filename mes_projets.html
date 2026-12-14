@@ -1,173 +1,333 @@
 <!DOCTYPE html>
-<html lang="fr" class="no-js" data-theme="light">
+<html lang="fr" data-theme="light" data-palette="sapphire">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Projets — Brunel TCHEKELI</title>
-  <meta name="description" content="Les projets data de Brunel TCHEKELI : applications Streamlit, machine learning, text mining, veille brevets et analyses de données.">
-  <meta name="keywords" content="portfolio, cv web, Brunel Tchekeli, btchekeli, data analyst, humanités numériques, veille technologique, développement local">
+  <title>Mes Projets & Réalisations Data | Brunel TCHEKELI</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Découvrez tous les projets data, applications Streamlit, analyses NLP et études brevets réalisés par Brunel TCHEKELI.">
+  <meta name="keywords" content="Projets Data, Streamlit, Machine Learning, NLP, Analyse Brevets, Python, Brunel Tchekeli">
   <meta name="author" content="Brunel TCHEKELI">
-  <meta name="theme-color" content="#fbf9f6">
-  <meta property="og:title" content="Projets — Brunel TCHEKELI">
-  <meta property="og:description" content="Les projets data de Brunel TCHEKELI : applications Streamlit, machine learning, text mining, veille brevets et analyses de données.">
-  <meta property="og:image" content="https://btchekeli.github.io/src/img/profil_linkedin.jpg">
-  <link rel="icon" href="src/My_logos/logo_secondaire_HB.png">
-  <script>
-    (function () {
-      var t = null;
-      try { t = localStorage.getItem("bt-theme"); } catch (e) {}
-      if (!t) t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-      document.documentElement.setAttribute("data-theme", t);
-    })();
-  </script>
+
+  <!-- Fonts & Icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css">
-  <script defer src="assets/js/main.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Core Modern Stylesheet -->
+  <link rel="stylesheet" href="src/css/style.css">
 </head>
 <body>
-<div class="bg-fx" aria-hidden="true"></div>
 
-<a class="skip-link" href="#contenu">Aller au contenu</a>
-<div class="progress" aria-hidden="true"></div>
-<header class="nav">
-  <div class="nav__inner">
-    <a class="brand magnetic" data-strength="0.2" href="index.html" aria-label="Accueil — Brunel TCHEKELI">
-      <span class="brand__mark">BT</span>
-      <span>Brunel Tchekeli<span class="brand__dot">.</span></span>
-    </a>
-    <nav class="nav__links" id="menu" aria-label="Navigation principale">
-      <a class="nav__link" href="index.html">Accueil</a>
-      <div class="dropdown">
-        <button class="nav__link" type="button" aria-expanded="false" aria-haspopup="true">Formations <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M6 9l6 6 6-6"/></svg></button>
-        <div class="dropdown__menu">
-          <a href="data_analyst.html"><strong>Master Data Analyst</strong><span>Mines Paris PSL · DataScientest</span></a>
-          <a href="humanum.html"><strong>Humanités Numériques</strong><span>Data mining · Université Lyon 2</span></a>
-          <a href="vti.html"><strong>Veille Technologique & Innovation</strong><span>Université Aix-Marseille</span></a>
-          <a href="sadl.html"><strong>Sociologie & Développement Local</strong><span>Socio-anthropologie · Lyon 2</span></a>
-        </div>
+  <!-- Ambient canvas and glow -->
+
+  <!-- Header -->
+  <header class="navbar-wrap">
+    <nav class="navbar" role="navigation" aria-label="Navigation principale">
+      <a href="index.html" class="nav-brand">
+        <img src="src/img/profil_linkedin.jpg" alt="Brunel Tchekeli" class="nav-brand-avatar">
+        <div class="nav-brand-text">Brunel <span>Tchekeli</span></div>
+      </a>
+
+      <div class="nav-links">
+        <a href="index.html" class="nav-link"><i class="fa-solid fa-arrow-left"></i> Accueil</a>
+        <a href="data_analyst.html" class="nav-link">Master Data Analyst</a>
+        <a href="humanum.html" class="nav-link">Humanités Numériques</a>
+        <a href="vti.html" class="nav-link">Veille & Innovation</a>
+        <a href="sadl.html" class="nav-link">SADL</a>
+        <a href="mes_projets.html" class="nav-link active">Mes projets</a>
+        <a href="contact.html" class="nav-link">Contact</a>
       </div>
-      <a class="nav__link" href="mes_projets.html" aria-current="page">Projets</a>
-      <a class="nav__link" href="loisirs.html">Loisirs</a>
-      <a class="nav__link" href="a_propos.html">À propos</a>
-      <a class="nav__link" href="contact.html">Contact</a>
+
+      <div class="nav-actions">
+        <!-- Palette Dropdown -->
+        <div class="palette-dropdown-wrap">
+          <button id="palette-toggle-btn" class="palette-toggle-btn" aria-label="Choisir une palette de couleurs" title="Changer les couleurs">
+            <i class="fa-solid fa-palette"></i>
+          </button>
+          <div id="palette-menu" class="palette-menu">
+            <button class="palette-option-btn active" data-palette="sapphire">
+              <span class="palette-swatch-circle" style="background: linear-gradient(135deg, #0ea5e9, #2563eb);"></span>
+              <span>Saphir & Azur (Défaut)</span>
+            </button>
+            <button class="palette-option-btn" data-palette="emerald">
+              <span class="palette-swatch-circle" style="background: linear-gradient(135deg, #10b981, #06b6d4);"></span>
+              <span>Émeraude & Or</span>
+            </button>
+            <button class="palette-option-btn" data-palette="sunset">
+              <span class="palette-swatch-circle" style="background: linear-gradient(135deg, #f43f5e, #f97316);"></span>
+              <span>Sunset & Corail</span>
+            </button>
+            <button class="palette-option-btn" data-palette="amethyst">
+              <span class="palette-swatch-circle" style="background: linear-gradient(135deg, #a855f7, #ec4899);"></span>
+              <span>Améthyste & Violet</span>
+            </button>
+            <button class="palette-option-btn" data-palette="gold">
+              <span class="palette-swatch-circle" style="background: linear-gradient(135deg, #fbbf24, #d97706);"></span>
+              <span>Or Prestige & Bronze</span>
+            </button>
+          </div>
+        </div>
+
+        <button id="theme-toggle-btn" class="theme-toggle-btn" aria-label="Changer de thème">
+          <i id="theme-icon" class="fa-solid fa-sun"></i>
+        </button>
+        <button id="mobile-toggle" class="mobile-toggle-btn" aria-label="Menu mobile">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
     </nav>
-    <div class="nav__actions">
-      <button class="icon-btn theme-toggle magnetic" data-strength="0.4" type="button" aria-label="Changer de thème"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i-sun"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i-moon"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg></button>
-      <button class="icon-btn burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span><span></span><span></span><span></span></span></button>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-nav" class="mobile-nav">
+      <a href="index.html"><i class="fa-solid fa-house"></i> Accueil</a>
+      <a href="mes_projets.html"><i class="fa-solid fa-laptop-code"></i> Mes projets</a>
+      <a href="data_analyst.html"><i class="fa-solid fa-chart-line"></i> Master Data Analyst</a>
+      <a href="humanum.html"><i class="fa-solid fa-brain"></i> Humanités Numériques</a>
+      <a href="vti.html"><i class="fa-solid fa-binoculars"></i> Veille & Innovation</a>
+      <a href="sadl.html"><i class="fa-solid fa-people-group"></i> Développement Local</a>
+      <a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a>
     </div>
-  </div>
-</header>
-<main id="contenu">
+  </header>
 
-<section class="page-hero">
-  <div class="wrap">
-    <div class="crumbs hero__fade"><a href="index.html">Accueil</a><span>/</span><span>Projets</span></div>
-    <h1 class="hero__title"><span class="line"><span>Mes projets</span></span><span class="line"><span><span class="serif-it accent">data.</span></span></span></h1>
-    <p class="lead hero__fade hero__fade--2">Applications interactives, machine learning, fouille de textes et veille : une sélection de travaux menés en formation et en autonomie.</p>
-  </div>
-</section>
-
-<section class="section section--tight">
-  <div class="wrap">
-    <div class="projects" data-stagger>
+  <main style="padding-top: 8rem; min-height: 80vh;">
+    <div class="container">
       
-      <article class="card tilt project" data-tilt="5" data-reveal>
-        <div class="project__media">
-          <span class="project__tag">Streamlit · Dataviz</span>
-          <img src="src/img/PACIFIC_DATAVIZ_CHALLENGE_COVER.jpg" alt="" loading="lazy">
-        </div>
-        <div class="project__body">
-          <h3>Pacific Dataviz Challenge 2023</h3>
-          <p>Participation au concours avec une application de visualisation interactive. Les données portent sur le prix des aliments, des fruits et légumes en Nouvelle-Calédonie.</p>
-          <div class="project__links"><a class="btn btn--primary btn--sm magnetic" href="https://pacificdatavizchallenges-tchek.streamlit.app/" target="_blank" rel="noopener"><span class="btn__label">Voir l'application<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></div>
-        </div>
-      </article>
-      <article class="card tilt project" data-tilt="5" data-reveal>
-        <div class="project__media">
-          <span class="project__tag">Machine learning</span>
-          <img src="src/img/co2_terre.jpg" alt="" loading="lazy">
-        </div>
-        <div class="project__body">
-          <h3>Global warming : visualisation & prédiction</h3>
-          <p>Application Streamlit réalisée chez DataScientest : analyse détaillée des données du réchauffement climatique et prédiction des anomalies de température jusqu'en 2050. Avec Hélène Lebourg Koulibaly et Guillaume Bogdanowicz.</p>
-          <div class="project__links"><a class="btn btn--primary btn--sm magnetic" href="https://global-warming.streamlit.app/" target="_blank" rel="noopener"><span class="btn__label">Voir l'application<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></div>
-        </div>
-      </article>
-      <article class="card tilt project" data-tilt="5" data-reveal>
-        <div class="project__media project__media--logo">
-          <span class="project__tag">Analyse de données</span>
-          <img src="src/img/logo_principal_HB.png" alt="" loading="lazy">
-        </div>
-        <div class="project__body">
-          <h3>World population data analysis</h3>
-          <p>Exploration et visualisation des données de la population mondiale.</p>
-          <div class="project__links"><a class="btn btn--primary btn--sm magnetic" href="src/Docs/World%20Population%20Analysis.html" target="_blank" rel="noopener"><span class="btn__label">Voir la page<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M7 17L17 7M9 7h8v8"/></svg></span></a><a class="btn btn--ghost btn--sm magnetic" href="src/Docs/World%20Population%20Analysis.pdf" download><span class="btn__label">PDF<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M12 4v12M6 12l6 6 6-6M5 20h14"/></svg></span></a></div>
-        </div>
-      </article>
-      <article class="card tilt project" data-tilt="5" data-reveal>
-        <div class="project__media">
-          <span class="project__tag">NLP · Text mining</span>
-          <img src="src/Docs/wordcloud.png" alt="" loading="lazy">
-        </div>
-        <div class="project__body">
-          <h3>Analyse d'avis sur ChatGPT</h3>
-          <p>Fouille de textes et analyse de sentiments à partir d'avis d'utilisateurs sur ChatGPT.</p>
-          <div class="project__links"><a class="btn btn--primary btn--sm magnetic" href="src/Docs/Analyse%20d%27avis%20ChatGPT.html" target="_blank" rel="noopener"><span class="btn__label">Voir la page<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M7 17L17 7M9 7h8v8"/></svg></span></a><a class="btn btn--ghost btn--sm magnetic" href="src/Docs/Analyse%20d%27avis%20ChatGPT.pdf" download><span class="btn__label">PDF<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M12 4v12M6 12l6 6 6-6M5 20h14"/></svg></span></a></div>
-        </div>
-      </article>
-      <article class="card tilt project" data-tilt="5" data-reveal>
-        <div class="project__media project__media--logo">
-          <span class="project__tag">Veille brevets</span>
-          <img src="src/img/logo_principal_HB.png" alt="" loading="lazy">
-        </div>
-        <div class="project__body">
-          <h3>Analyse des déposants de brevets</h3>
-          <p>Étude des principaux déposants de brevets : un cas pratique de veille technologique.</p>
-          <div class="project__links"><a class="btn btn--primary btn--sm magnetic" href="src/Docs/Deposant_brevets.html" target="_blank" rel="noopener"><span class="btn__label">Voir la page<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M7 17L17 7M9 7h8v8"/></svg></span></a><a class="btn btn--ghost btn--sm magnetic" href="src/Docs/Deposant_brevets.pdf" download><span class="btn__label">PDF<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M12 4v12M6 12l6 6 6-6M5 20h14"/></svg></span></a></div>
-        </div>
-      </article>
-      <article class="card tilt project" data-tilt="5" data-reveal>
-        <div class="project__media project__media--logo">
-          <span class="project__tag">Python · Sécurité</span>
-          <img src="src/Docs/qrcode.png" alt="" loading="lazy">
-        </div>
-        <div class="project__body">
-          <h3>Générer un QR code sécurisé</h3>
-          <p>Script Python pour générer un QR code et en sécuriser le contenu.</p>
-          <div class="project__links"><a class="btn btn--primary btn--sm magnetic" href="src/Docs/Generer_un_Qr_Code_securise.html" target="_blank" rel="noopener"><span class="btn__label">Voir la page<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M7 17L17 7M9 7h8v8"/></svg></span></a><a class="btn btn--ghost btn--sm magnetic" href="src/Docs/Generer_un_Qr_Code_securise.pdf" download><span class="btn__label">PDF<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M12 4v12M6 12l6 6 6-6M5 20h14"/></svg></span></a></div>
-        </div>
-      </article>
-      <article class="card project project--soon" data-reveal>
-        <span class="role-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg></span>
-        <h3>Prochain projet</h3>
-        <p>À venir… Une idée à me proposer ?</p>
-        <div style="margin-top:1rem"><a class="btn btn--ghost btn--sm magnetic" href="contact.html" ><span class="btn__label">Me contacter<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="i-arrow"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
-      </article>
-    </div>
-  </div>
-</section>
-</main>
+      <!-- Page Hero Header -->
+      <div class="section-header" style="margin-bottom: 2.5rem;">
+        <span class="section-tag"><i class="fa-solid fa-folder-open"></i> Portfolio de Réalisations</span>
+        <h2>Mes Projets & Travaux Analytiques</h2>
+        <p>Explorez mes applications interactives en production, mes travaux de Machine Learning et mes rapports méthodologiques complets.</p>
+      </div>
 
-<footer class="footer">
-  <div class="wrap">
-    <div class="footer__grid">
-      <div>
-        <p class="eyebrow">Travaillons ensemble</p>
-        <p class="footer__big"><a href="mailto:brunelt7@gmail.com">brunelt7@gmail.com</a></p>
+      <!-- Filter Buttons -->
+      <div class="projects-filter">
+        <button class="pill-tag project-filter-btn active" data-filter="all">Tous les projets</button>
+        <button class="pill-tag project-filter-btn" data-filter="streamlit">Apps Streamlit</button>
+        <button class="pill-tag project-filter-btn" data-filter="ml">Machine Learning & IA</button>
+        <button class="pill-tag project-filter-btn" data-filter="nlp">NLP & Fouille de texte</button>
+        <button class="pill-tag project-filter-btn" data-filter="veille">Veille & Brevets</button>
       </div>
-      <div class="footer__links">
-        <a class="btn btn--ghost btn--sm magnetic" href="https://www.linkedin.com/in/brunel-tchekeli" target="_blank" rel="noopener"><span class="btn__label">LinkedIn<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg></span></a>
-        <a class="btn btn--ghost btn--sm magnetic" href="https://github.com/btchekeli" target="_blank" rel="noopener"><span class="btn__label">GitHub<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span></a>
-        <a class="btn btn--ghost btn--sm magnetic" href="https://europa.eu/europass/eportfolio/api/eprofile/shared-profile/03a7e5b2-bd33-4be1-8283-cfd396af3f20?view=html" target="_blank" rel="noopener"><span class="btn__label">CV Europass<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><rect x="4" y="3" width="16" height="18" rx="2.5"/><circle cx="12" cy="9" r="2.5"/><path d="M8 16c.8-1.8 2.2-2.6 4-2.6s3.2.8 4 2.6"/></svg></span></a>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid" style="margin-bottom: 5rem;">
+        
+        <!-- Project 1: Pacific Dataviz -->
+        <div class="project-card-wrapper" data-category="streamlit data">
+          <div class="glass-card project-card">
+            <div class="project-thumb">
+              <img src="src/img/PACIFIC_DATAVIZ_CHALLENGE_COVER.jpg" alt="Pacific Dataviz Challenge">
+              <div class="project-badge-overlay"><i class="fa-solid fa-trophy"></i> Concours Dataviz</div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Pacific Dataviz Challenge 2023</h3>
+              <p class="project-desc">
+                Application Streamlit interactive développée pour le concours Pacific Dataviz Challenge 2023. Visualisation de l'évolution des prix alimentaires, fruits et légumes en Nouvelle-Calédonie à partir de jeux de données publics.
+              </p>
+              <div class="project-tags">
+                <span class="pill-tag">Python</span>
+                <span class="pill-tag">Streamlit</span>
+                <span class="pill-tag">Plotly</span>
+                <span class="pill-tag">Data Storytelling</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://pacificdatavizchallenges-tchek.streamlit.app/" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Démo Live
+                </a>
+                <button class="btn btn-secondary btn-sm open-project-modal-btn" data-project="pacific">
+                  <i class="fa-solid fa-circle-info"></i> Détails
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Global Warming -->
+        <div class="project-card-wrapper" data-category="streamlit ml data">
+          <div class="glass-card project-card">
+            <div class="project-thumb">
+              <img src="src/img/co2_terre.jpg" alt="Global Warming Streamlit">
+              <div class="project-badge-overlay"><i class="fa-solid fa-temperature-arrow-up"></i> Machine Learning</div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Global Warming & Prédictions ML 2050</h3>
+              <p class="project-desc">
+                Analyse détaillée de l'impact des gaz à effet de serre sur les températures mondiales, intégrant une section de régression et prédiction d'anomalies thermiques jusqu'en 2050. Projet de formation DataScientest / Mines Paris PSL.
+              </p>
+              <div class="project-tags">
+                <span class="pill-tag">Python</span>
+                <span class="pill-tag">Scikit-Learn</span>
+                <span class="pill-tag">Streamlit</span>
+                <span class="pill-tag">Séries Temporelles</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://global-warming.streamlit.app/" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Démo Live
+                </a>
+                <button class="btn btn-secondary btn-sm open-project-modal-btn" data-project="globalwarming">
+                  <i class="fa-solid fa-circle-info"></i> Détails
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Analyse Avis ChatGPT -->
+        <div class="project-card-wrapper" data-category="nlp data">
+          <div class="glass-card project-card">
+            <div class="project-thumb">
+              <img src="src/Docs/wordcloud.png" alt="Analyse Avis ChatGPT">
+              <div class="project-badge-overlay"><i class="fa-solid fa-comments"></i> NLP & Sentiment</div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Analyse d'Avis Utilisateurs ChatGPT</h3>
+              <p class="project-desc">
+                Fouille de données textuelles (NLP) sur les retours d'utilisateurs de ChatGPT. Extraction thématique, analyse de polarité des sentiments et génération de nuages de mots interactifs.
+              </p>
+              <div class="project-tags">
+                <span class="pill-tag">NLP</span>
+                <span class="pill-tag">NLTK / SpaCy</span>
+                <span class="pill-tag">WordCloud</span>
+                <span class="pill-tag">Text Mining</span>
+              </div>
+              <div class="project-actions">
+                <a href="src/Docs/Analyse d'avis ChatGPT.html" target="_blank" class="btn btn-primary btn-sm">
+                  <i class="fa-solid fa-code"></i> Voir rapport HTML
+                </a>
+                <a href="src/Docs/Analyse d'avis ChatGPT.pdf" target="_blank" download class="btn btn-outline btn-sm">
+                  <i class="fa-solid fa-file-pdf"></i> PDF
+                </a>
+                <button class="btn btn-secondary btn-sm open-project-modal-btn" data-project="chatgpt">
+                  <i class="fa-solid fa-circle-info"></i> Détails
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: Déposants Brevets -->
+        <div class="project-card-wrapper" data-category="veille data">
+          <div class="glass-card project-card">
+            <div class="project-thumb">
+              <img src="src/img/matheo-analyzer.png" alt="Analyse Déposants Brevets">
+              <div class="project-badge-overlay"><i class="fa-solid fa-lightbulb"></i> Propriété Intellectuelle</div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Cartographie des Déposants de Brevets</h3>
+              <p class="project-desc">
+                Étude scientométrique et cartographie de réseaux d'innovation à partir des bases de brevets mondiales (WIPO, INPI, Google Patents). Identification des pôles technologiques majeurs.
+              </p>
+              <div class="project-tags">
+                <span class="pill-tag">Veille Brevets</span>
+                <span class="pill-tag">WIPO / INPI</span>
+                <span class="pill-tag">Gephi</span>
+                <span class="pill-tag">Intelligence Éco</span>
+              </div>
+              <div class="project-actions">
+                <a href="src/Docs/Deposant_brevets.html" target="_blank" class="btn btn-primary btn-sm">
+                  <i class="fa-solid fa-code"></i> Voir étude HTML
+                </a>
+                <a href="src/Docs/Deposant_brevets.pdf" target="_blank" download class="btn btn-outline btn-sm">
+                  <i class="fa-solid fa-file-pdf"></i> PDF
+                </a>
+                <button class="btn btn-secondary btn-sm open-project-modal-btn" data-project="brevets">
+                  <i class="fa-solid fa-circle-info"></i> Détails
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5: World Population -->
+        <div class="project-card-wrapper" data-category="data">
+          <div class="glass-card project-card">
+            <div class="project-thumb">
+              <img src="src/img/octavian-unsplash.jpg" alt="World Population Analysis">
+              <div class="project-badge-overlay"><i class="fa-solid fa-globe"></i> Démographie</div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">World Population Data Analysis</h3>
+              <p class="project-desc">
+                Analyse statistique approfondie des trajectoires démographiques par pays et continents : corrélations fertilité, espérance de vie, pyramides des âges et dynamique mondiale.
+              </p>
+              <div class="project-tags">
+                <span class="pill-tag">Pandas</span>
+                <span class="pill-tag">Statistiques</span>
+                <span class="pill-tag">Seaborn</span>
+                <span class="pill-tag">Visualisation</span>
+              </div>
+              <div class="project-actions">
+                <a href="src/Docs/World Population Analysis.html" target="_blank" class="btn btn-primary btn-sm">
+                  <i class="fa-solid fa-chart-column"></i> Rapport HTML
+                </a>
+                <a href="src/Docs/World Population Analysis.pdf" target="_blank" download class="btn btn-outline btn-sm">
+                  <i class="fa-solid fa-file-pdf"></i> PDF
+                </a>
+                <button class="btn btn-secondary btn-sm open-project-modal-btn" data-project="worldpop">
+                  <i class="fa-solid fa-circle-info"></i> Détails
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6: QR Code Sécurisé -->
+        <div class="project-card-wrapper" data-category="data">
+          <div class="glass-card project-card">
+            <div class="project-thumb">
+              <img src="src/Docs/qrcode.png" alt="Générateur QR Code">
+              <div class="project-badge-overlay"><i class="fa-solid fa-shield-halved"></i> Crypto & Sécurité</div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Générateur de QR Code Sécurisé</h3>
+              <p class="project-desc">
+                Implémentation Python d'un générateur de QR codes cryptés assurant la signature numérique et la vérification d'intégrité de documents sensibles.
+              </p>
+              <div class="project-tags">
+                <span class="pill-tag">Python</span>
+                <span class="pill-tag">Cryptographie</span>
+                <span class="pill-tag">QR Code</span>
+                <span class="pill-tag">Sécurité</span>
+              </div>
+              <div class="project-actions">
+                <a href="src/Docs/Generer_un_Qr_Code_securise.html" target="_blank" class="btn btn-primary btn-sm">
+                  <i class="fa-solid fa-file-code"></i> Doc HTML
+                </a>
+                <a href="src/Docs/Generer_un_Qr_Code_securise.pdf" target="_blank" download class="btn btn-outline btn-sm">
+                  <i class="fa-solid fa-file-pdf"></i> PDF
+                </a>
+                <button class="btn btn-secondary btn-sm open-project-modal-btn" data-project="qrcode">
+                  <i class="fa-solid fa-circle-info"></i> Détails
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
       </div>
+
     </div>
-    <div class="footer__bottom">
-      <span>© <span data-year>2026</span> Brunel TCHEKELI — conçu et codé à la main.</span>
-      <span>Hébergé sur GitHub Pages · <a href="#contenu">Haut de page ↑</a></span>
+  </main>
+
+  <!-- Project Modal -->
+  <div id="project-modal" class="modal-overlay" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <button id="modal-close-btn" class="modal-close-btn" aria-label="Fermer"><i class="fa-solid fa-xmark"></i></button>
+      <div id="modal-body-content"></div>
     </div>
   </div>
-</footer>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container" style="text-align: center;">
+      <p style="color: var(--text-muted); font-size: 0.9rem;">
+        © 2026 Brunel TCHEKELI — Projets Data, IA & Veille Technologique.
+      </p>
+    </div>
+  </footer>
+
+  <script src="src/js/app.js"></script>
+  <script src="src/js/effects.js"></script>
 </body>
 </html>
