@@ -703,3 +703,22 @@ function initCertificationsLink() {
   });
   if (location.hash === '#certifications') setTimeout(openCertificationsTab, 150);
 }
+
+/* ===================================================================
+   Affiches : « Voir le poster » ouvre l'image en grand sur la page
+   =================================================================== */
+document.addEventListener('DOMContentLoaded', () => {
+  const box = document.getElementById('poster-lightbox');
+  if (!box || typeof box.showModal !== 'function') return; // sinon, le lien ouvre simplement l'image
+  const img = box.querySelector('img');
+  document.querySelectorAll('a[data-lightbox]').forEach((a) => {
+    a.addEventListener('click', (e) => {
+      e.preventDefault();
+      img.src = a.getAttribute('href');
+      img.alt = a.querySelector('img')?.alt || 'Affiche agrandie';
+      box.showModal();
+    });
+  });
+  box.querySelector('.poster-lightbox-close').addEventListener('click', () => box.close());
+  box.addEventListener('click', (e) => { if (e.target === box) box.close(); });
+});

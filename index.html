@@ -23,7 +23,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 
   <!-- Core Modern Stylesheet -->
-  <link rel="stylesheet" href="src/css/style.css?v=20261214g">
+  <link rel="stylesheet" href="src/css/style.css?v=20261214j">
 </head>
 <body>
 
@@ -901,9 +901,9 @@
               <div class="glass-card timeline-card">
                 <div class="timeline-top">
                   <div class="timeline-title-area">
-                    <h3>Formation DevOps</h3>
+                    <h3>DevOps — Développement &amp; Exploitation</h3>
                     <div class="timeline-company">
-                      <i class="fa-solid fa-university"></i> D-CLIC Francophonie
+                      <i class="fa-solid fa-university"></i> D-CLIC · Organisation internationale de la Francophonie
                     </div>
                   </div>
                   <span class="timeline-date-badge timeline-date-current">12/2026 — En cours</span>
@@ -911,17 +911,47 @@
                 <div class="timeline-logos">
                   <img src="src/img/logo-dclic-oif.jpg" alt="D-CLIC, Organisation internationale de la Francophonie" class="timeline-logo-img timeline-logo-wide">
                 </div>
-                <p class="timeline-desc">
-                  Automatisation du cycle de vie logiciel : intégration et déploiement continus, conteneurs, infrastructure et supervision.
-                </p>
+
+                <div class="poster-layout">
+                  <div class="poster-info">
+                    <p class="timeline-desc">
+                      Formation professionnelle de niveau expert, 100 % en ligne et en français. Du code à la production : livrer des applications automatisées, sécurisées et supervisées.
+                    </p>
+                    <div class="poster-facts">
+                      <span><i class="fa-regular fa-calendar"></i> 8 semaines + S0</span>
+                      <span><i class="fa-regular fa-clock"></i> 80 heures</span>
+                      <span><i class="fa-solid fa-gauge"></i> 10 h / semaine</span>
+                      <span><i class="fa-solid fa-laptop"></i> 100 % en ligne</span>
+                    </div>
+                    <ul class="timeline-bullets">
+                      <li>Culture DevOps, Git et GitHub, pipeline d'intégration continue</li>
+                      <li>Conteneurs, livraison continue, Kubernetes et Infrastructure as Code</li>
+                      <li>Observabilité et monitoring, sécurité dès la conception (DevSecOps)</li>
+                      <li>Déploiement dans le cloud et projet final « du code à la production »</li>
+                    </ul>
+                    <p class="poster-validation"><i class="fa-solid fa-certificate"></i> Validation : badge électronique et attestation de formation</p>
+                  </div>
+                  <a class="poster-thumb" href="src/img/affiche-devops-dclic.jpg" data-lightbox title="Agrandir l'affiche de la formation">
+                    <img src="src/img/affiche-devops-dclic-mini.jpg" alt="Affiche de la formation DevOps D-CLIC" loading="lazy">
+                    <span><i class="fa-solid fa-magnifying-glass-plus"></i> Agrandir</span>
+                  </a>
+                </div>
+
                 <div class="timeline-tags">
-                  <span class="pill-tag">DevOps</span>
-                  <span class="pill-tag">CI/CD</span>
+                  <span class="pill-tag">Linux</span>
+                  <span class="pill-tag">Bash</span>
+                  <span class="pill-tag">Git &amp; GitHub</span>
                   <span class="pill-tag">Docker</span>
-                  <span class="pill-tag">Cloud</span>
+                  <span class="pill-tag">Terraform</span>
+                  <span class="pill-tag">Ansible</span>
+                  <span class="pill-tag">Kubernetes</span>
+                  <span class="pill-tag">Prometheus</span>
+                  <span class="pill-tag">Grafana</span>
                 </div>
                 <div class="timeline-tags">
                   <span class="btn btn-secondary btn-sm btn-coming" aria-disabled="true" title="Bientôt disponible"><i class="fa-solid fa-award"></i> Voir les certifications <em>bientôt</em></span>
+                  <a href="src/img/affiche-devops-dclic.jpg" class="btn btn-primary btn-sm" data-lightbox><i class="fa-solid fa-image"></i> Voir le poster</a>
+                  <a href="src/Docs/Affiche_DevOps_D-CLIC.pdf" class="btn btn-secondary btn-sm" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> PDF</a>
                 </div>
               </div>
             </div>
@@ -1741,7 +1771,12 @@
   </button>
 
   <!-- Application Logic Scripts -->
-  <script src="src/js/app.js?v=20261214g"></script>
-  <script src="src/js/effects.js?v=20261214g"></script>
+  <script src="src/js/app.js?v=20261214j"></script>
+  <script src="src/js/effects.js?v=20261214j"></script>
+  <!-- Agrandissement d'une affiche -->
+  <dialog id="poster-lightbox" class="poster-lightbox" aria-label="Affiche agrandie">
+    <button type="button" class="poster-lightbox-close" aria-label="Fermer"><i class="fa-solid fa-xmark"></i></button>
+    <img alt="Affiche agrandie">
+  </dialog>
 </body>
 </html>
