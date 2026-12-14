@@ -9,6 +9,8 @@ document.addEventListener('DOMContentLoaded', () => {
   initTypingEffect();
   initNavbar();
   initRobotAvatarReveal();
+  initNavDropdown();
+  initCertificationsLink();
   initCardSpotlightGlow();
   initTimelineTabs();
   initProjectFilters();
@@ -308,7 +310,7 @@ const projectsDatabase = {
     title: 'Global Warming & Prédictions Machine Learning 2050',
     badge: 'Machine Learning & Climat',
     image: 'src/img/co2_terre.jpg',
-    summary: 'Projet de modélisation prédictive d\'anomalies climatiques mondiales développé chez DataScientest en partenariat avec Mines Paris PSL. Analyse des corrélations CO2/température et projection des tendances jusqu\'en 2050.',
+    summary: 'Projet de modélisation prédictive d\'anomalies climatiques mondiales développé chez Liora en partenariat avec Mines Paris PSL. Analyse des corrélations CO2/température et projection des tendances jusqu\'en 2050.',
     methodology: 'Modèles de régression linéaire avancée, séries temporelles SARIMA et Random Forest Regressor pour prédire l\'évolution des températures mondiales selon différents scénarios d\'émissions.',
     techs: ['Python', 'Scikit-Learn', 'Streamlit', 'Time Series', 'Seaborn', 'Machine Learning'],
     liveDemo: 'https://global-warming.streamlit.app/',
@@ -642,4 +644,62 @@ function initCardSpotlightGlow() {
       card.style.setProperty('--card-y', `${y}px`);
     });
   });
+}
+
+/* ===================================================================
+   Menu « Formations » : reste ouvert le temps d'atteindre une carte,
+   et s'ouvre aussi au clic (clavier, tablette)
+   =================================================================== */
+function initNavDropdown() {
+  document.querySelectorAll('.nav-dropdown').forEach((dd) => {
+    const trigger = dd.querySelector('.nav-dropdown-trigger');
+    let closeTimer = null;
+    const open = () => { if (dd.classList.contains('force-closed')) return; clearTimeout(closeTimer); dd.classList.add('open'); trigger?.setAttribute('aria-expanded', 'true'); };
+    const close = () => { dd.classList.remove('open'); trigger?.setAttribute('aria-expanded', 'false'); };
+    dd.addEventListener('mouseenter', open);
+    dd.addEventListener('mouseleave', () => { closeTimer = setTimeout(close, 350); });
+    // sur écran tactile, le premier toucher ouvre le menu au lieu de quitter la page
+    trigger?.addEventListener('click', (e) => {
+      if (!window.matchMedia('(hover: none)').matches) return;
+      e.preventDefault();
+      dd.classList.contains('open') ? close() : open();
+    });
+    document.addEventListener('click', (e) => { if (!dd.contains(e.target)) close(); });
+    // après un choix dans le menu, il se referme même si la souris est encore dessus
+    dd.querySelectorAll('.nav-dropdown-menu a').forEach((a) => a.addEventListener('click', () => {
+      close();
+      dd.classList.add('force-closed');
+      dd.addEventListener('mouseleave', () => dd.classList.remove('force-closed'), { once: true });
+    }));
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
+  });
+}
+
+/* ===================================================================
+   Lien « Autres certifications » : ouvre l'onglet
+   « Certifications & Titres » du parcours et y descend
+   =================================================================== */
+function openCertificationsTab() {
+  const btn = document.querySelector('.timeline-tab-btn[data-target="timeline-certifs"]');
+  if (!btn) return;
+  btn.click();
+  document.getElementById('experience')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+function initCertificationsLink() {
+  document.querySelectorAll('a[href$="#certifications"]').forEach((a) => {
+    a.addEventListener('click', (e) => {
+      if (!document.querySelector('.timeline-tab-btn[data-target="timeline-certifs"]')) return;
+      e.preventDefault();
+      document.getElementById('mobile-nav')?.classList.remove('open');
+      document.querySelectorAll('.nav-dropdown').forEach((d) => {
+        d.classList.remove('open');
+        // le menu se referme même si la souris est encore dessus
+        d.classList.add('force-closed');
+        d.addEventListener('mouseleave', () => d.classList.remove('force-closed'), { once: true });
+      });
+      history.replaceState(null, '', '#certifications');
+      openCertificationsTab();
+    });
+  });
+  if (location.hash === '#certifications') setTimeout(openCertificationsTab, 150);
 }

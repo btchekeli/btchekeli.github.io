@@ -2725,3 +2725,165 @@ textarea.form-control {
 .reveal-variant { position: absolute; inset: 0; width: 100%; height: 100%; }
 [data-reveal-style="robot"] .reveal-cyborg,
 [data-reveal-style="cyborg"] .reveal-robot { display: none; }
+
+/* ===================================================================
+   Corrections du 14 déc.
+   =================================================================== */
+/* Menu Formations : pont invisible entre le bouton et le menu,
+   pour que la souris ne « tombe » pas dans l'espace vide */
+.nav-dropdown-menu::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -20px;
+  height: 20px;
+}
+
+.icon-certifs {
+  background: rgba(99, 102, 241, 0.18);
+  color: #4f46e5;
+}
+
+/* Barre de navigation : rien ne doit dépasser entre 1025 et 1440 px de large */
+@media (max-width: 1440px) and (min-width: 1025px) {
+  .nav-links .nav-link > i:not(.nav-chevron) { display: none; }
+}
+@media (max-width: 1200px) and (min-width: 1025px) {
+  .nav-links .nav-link { padding: 0.42rem 0.55rem; }
+  .nav-cta-btn span { display: none; }
+}
+.nav-dropdown.force-closed .nav-dropdown-menu { opacity: 0; pointer-events: none; }
+
+/* ===================================================================
+   Corrections du 14 décembre
+   =================================================================== */
+/* Badge « Mines Paris PSL » : il ne cache plus le lieu ni les tags */
+.badge-2 { bottom: auto; top: 42%; left: -48px; }
+@media (max-width: 1024px) { .badge-2 { left: -12px; } }
+
+/* Menu Formations en verre dépoli */
+.nav-dropdown-menu {
+  background: rgba(255, 255, 255, 0.74);
+  backdrop-filter: blur(30px) saturate(180%);
+  -webkit-backdrop-filter: blur(30px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 25px 60px -20px rgba(15, 23, 42, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+[data-theme="dark"] .nav-dropdown-menu {
+  background: rgba(15, 23, 42, 0.74);
+  border-color: rgba(148, 163, 184, 0.18);
+  box-shadow: 0 25px 60px -20px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+.nav-dropdown-menu .dropdown-card { background: rgba(255, 255, 255, 0.45); }
+[data-theme="dark"] .nav-dropdown-menu .dropdown-card { background: rgba(30, 41, 59, 0.45); }
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .nav-dropdown-menu { background: rgba(255, 255, 255, 0.97); }
+  [data-theme="dark"] .nav-dropdown-menu { background: rgba(15, 23, 42, 0.97); }
+}
+.icon-mobile { background: rgba(2, 132, 199, 0.15); color: #0284c7; }
+
+/* Badge « L'Esprit & la Détermination » lisible sur fond clair */
+.invictus-tag { background: rgba(194, 65, 12, 0.1); border-color: rgba(194, 65, 12, 0.28); color: #c2410c; }
+[data-theme="dark"] .invictus-tag { background: rgba(251, 146, 60, 0.14); border-color: rgba(251, 146, 60, 0.35); color: #fdba74; }
+
+/* Parcours : trois parties séparées */
+.timeline-jumps { flex-wrap: wrap; }
+.timeline-jumps .tab-btn { display: inline-flex; align-items: center; gap: 0.45rem; text-decoration: none; }
+.timeline-subhead {
+  display: flex; align-items: center; gap: 1rem;
+  max-width: 900px; margin: 4rem auto 2rem; padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-subtle);
+  scroll-margin-top: 110px;
+}
+.timeline-jumps + .timeline-subhead { margin-top: 1rem; }
+.timeline-subhead-icon {
+  width: 48px; height: 48px; flex: 0 0 48px; border-radius: 14px;
+  display: grid; place-items: center; font-size: 1.2rem; color: #fff;
+  background: var(--gradient-primary); box-shadow: 0 8px 20px -8px rgba(99, 102, 241, 0.6);
+}
+.timeline-subhead h3 { font-size: 1.45rem; margin: 0; }
+.timeline-subhead p { margin: 0.15rem 0 0; color: var(--text-muted); font-size: 0.92rem; }
+.timeline-item[id] { scroll-margin-top: 110px; }
+.timeline-item:target .timeline-card { box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.55), var(--shadow-md); }
+.timeline-date-current { background: rgba(16, 185, 129, 0.12); color: #059669; border-color: rgba(16, 185, 129, 0.35); }
+.btn-coming { opacity: 0.6; cursor: default; pointer-events: none; }
+.btn-coming em { font-style: normal; font-size: 0.72rem; padding: 0.1rem 0.45rem; border-radius: 999px; background: rgba(99, 102, 241, 0.12); margin-left: 0.25rem; }
+
+/* Bas de page : photo à la bonne taille */
+.footer .nav-brand-avatar { width: 40px; height: 40px; flex: 0 0 40px; }
+
+/* « Ils nous ont fait confiance » */
+.footer-trust { text-align: center; padding: 2rem 0 2.5rem; border-top: 1px solid var(--border-subtle); }
+.footer-trust h4 { font-size: 1.05rem; margin-bottom: 1.25rem; color: var(--text-primary); }
+.footer-trust-logos { display: flex; justify-content: center; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
+.trust-logo {
+  display: grid; place-items: center; height: 96px; min-width: 200px; padding: 0.9rem 1.5rem;
+  background: #fff; border: 1px solid var(--border-card); border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm, 0 4px 14px -6px rgba(15, 23, 42, 0.15));
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.trust-logo:hover { transform: translateY(-3px); box-shadow: 0 12px 28px -12px rgba(15, 23, 42, 0.3); }
+.trust-logo img { max-height: 70px; max-width: 220px; width: auto; height: auto; }
+.trust-logo { height: 112px; }
+.trust-logo img[src*="by-sublime-art"] { max-height: 92px; }
+.timeline-logo-img.timeline-logo-wide { width: auto; max-width: 260px; height: 52px; object-fit: contain; background: #fff; padding: 4px 8px; }
+.timeline-logo-img.timeline-logo-wide { height: 72px; max-width: 300px; }
+/* Photo de la barre : toujours 40 px, sur toutes les pages */
+.nav-brand-avatar { width: 40px; height: 40px; flex: 0 0 40px; }
+
+/* Verre dépoli bien visible : plus transparent, flou modéré, reflet sur le bord */
+.navbar, .navbar.scrolled {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.42), rgba(255, 255, 255, 0.22));
+  backdrop-filter: blur(14px) saturate(170%);
+  -webkit-backdrop-filter: blur(14px) saturate(170%);
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  box-shadow: 0 10px 30px -12px rgba(15, 23, 42, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.9), inset 0 -1px 0 rgba(255, 255, 255, 0.25);
+}
+[data-theme="dark"] .navbar, [data-theme="dark"] .navbar.scrolled {
+  background: linear-gradient(135deg, rgba(30, 41, 59, 0.5), rgba(15, 23, 42, 0.32));
+  border-color: rgba(148, 163, 184, 0.22);
+  box-shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+.nav-dropdown-menu {
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0.35));
+  backdrop-filter: blur(16px) saturate(170%);
+  -webkit-backdrop-filter: blur(16px) saturate(170%);
+}
+[data-theme="dark"] .nav-dropdown-menu { background: linear-gradient(160deg, rgba(30, 41, 59, 0.62), rgba(15, 23, 42, 0.45)); }
+.nav-dropdown-menu .dropdown-card { background: rgba(255, 255, 255, 0.5); }
+.mobile-nav {
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(18px) saturate(170%);
+  -webkit-backdrop-filter: blur(18px) saturate(170%);
+}
+[data-theme="dark"] .mobile-nav { background: rgba(15, 23, 42, 0.6); }
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .navbar, .navbar.scrolled, .nav-dropdown-menu, .mobile-nav { background: rgba(255, 255, 255, 0.97); }
+}
+
+/* Le verre de la barre passe sur une couche à part (::after) :
+   la barre ne « bloque » plus le flou du menu Formations placé dedans */
+.navbar, .navbar.scrolled,
+[data-theme="dark"] .navbar, [data-theme="dark"] .navbar.scrolled {
+  background: transparent;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  isolation: isolate;
+}
+.navbar::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.42), rgba(255, 255, 255, 0.22));
+  backdrop-filter: blur(14px) saturate(170%);
+  -webkit-backdrop-filter: blur(14px) saturate(170%);
+}
+[data-theme="dark"] .navbar::after { background: linear-gradient(135deg, rgba(30, 41, 59, 0.5), rgba(15, 23, 42, 0.32)); }
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .navbar::after { background: rgba(255, 255, 255, 0.97); }
+  [data-theme="dark"] .navbar::after { background: rgba(15, 23, 42, 0.97); }
+}

@@ -19,7 +19,9 @@
       const dx = e.clientX - (r.left + r.width / 2);
       const dy = e.clientY - (r.top + r.height / 2);
       // les grands boutons pleine largeur bougent moins
-      const k = r.width > 260 ? STRENGTH * 0.35 : STRENGTH;
+      // dans la barre de navigation, l'effet reste léger pour que rien ne sorte de la barre
+      const inNav = !!el.closest('.navbar');
+      const k = inNav ? 0.1 : (r.width > 260 ? STRENGTH * 0.35 : STRENGTH);
       el.classList.add('is-magnet');
       el.style.translate = `${(dx * k).toFixed(1)}px ${(dy * k).toFixed(1)}px`;
     });
@@ -31,13 +33,16 @@
 
   /* ---------- Cartes inclinables ---------- */
   const TILT = '.glass-card, .metric-card, .tech-logo-card, .pillar-item, .contact-method';
-  const NO_TILT = '.invictus-card'; // cartes à laisser immobiles
+  // cartes à laisser immobiles : Invictus et tout le parcours (expériences, diplômes, certifications)
+  const NO_TILT = '.invictus-card, #experience .glass-card, #experience .timeline-card';
+  // pages de détail des formations académiques : aucune carte ne se penche
+  const NO_TILT_PAGE = /(data_analyst|humanum|vti|sadl)\.html$/i.test(location.pathname);
   const MAX_DEG = 8;
   const MAX_SIZE = 720; // les très grands blocs ne s'inclinent pas
 
   document.querySelectorAll(TILT).forEach((card) => {
     // éviter d'incliner une carte placée dans une autre carte inclinable
-    if (card.matches(NO_TILT)) return;
+    if (NO_TILT_PAGE || card.matches(NO_TILT)) return;
     if (card.parentElement && card.parentElement.closest(TILT)) return;
     let raf = 0;
     let glare = null;
