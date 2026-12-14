@@ -2909,3 +2909,8 @@ textarea.form-control {
 .poster-lightbox { margin: auto; inset: 0; position: fixed; }
 /* Rangée de boutons sous les étiquettes : un peu d'air */
 .timeline-tags + .timeline-tags { margin-top: 1.1rem; gap: 0.75rem; }
+.poster-layout-wide { grid-template-columns: 1fr 230px; }
+@media (max-width: 640px) { .poster-layout-wide { grid-template-columns: 1fr; } }
+/* Agrandissement : l'image fixe la taille (affiches verticales et attestations horizontales) */
+.poster-lightbox { max-width: none; width: fit-content; }
+.poster-lightbox img { max-width: min(92vw, 1300px); max-height: 92vh; width: auto; height: auto; }
